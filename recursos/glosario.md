@@ -50,8 +50,6 @@ Términos básicos para entender el análisis de la calidad del agua en la costa
 
 **RIIGLO:** red de gobiernos locales que reúne los datos de monitoreo de la costa.
 
-**Resumen oficial:** informe del organismo con el porcentaje de mediciones por categoría. Se usa para comparar con los cálculos de este proyecto.
-
 **Recomendación sanitaria:** indicación sobre si el agua es segura para la salud. Este análisis no la da.
 
 **Ficha técnica:** documento que explica cómo se calcularon los datos y qué significan.

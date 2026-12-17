@@ -1,0 +1,18 @@
+# Notebooks: checkpoints automáticos de Jupyter
+.ipynb_checkpoints/
+
+# Python: caché y entornos virtuales
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archivos temporales de Office (aparecen cuando el PPTX o el PBIX están abiertos)
+~$*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno, por si se usan claves o credenciales
+.env

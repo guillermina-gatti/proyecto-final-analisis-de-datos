@@ -12,7 +12,6 @@ Análisis de la calidad del agua en la costa sur del Río de la Plata, entre Tig
 | Archivo | Contenido | Uso |
 |---------|-----------|-----|
 | `agc_p_indice_riodelaplata_estac_total.csv` | ICA por localidad, estación, año y temporada | Archivo principal |
-| `agc_p_indice_ica_promedio_total_2023_2025.csv` | Porcentaje de mediciones por categoría, 2023 a 2025 | Comparación con el resumen oficial |
 | `ica_limpio.csv` | Mediciones con valor de ICA, generado por `01_limpieza` | Entrada de los notebooks 02 y 03 |
 
 ## Índice utilizado
@@ -25,7 +24,7 @@ El ICA (metodología CCME) va de 0 a 100. Un valor de 95 o más corresponde a la
 |-------|----------|-----------|
 | 1 | `01_limpieza.ipynb` | Carga y limpieza de los datos originales |
 | 2 | `02_alguna_vez_estuvo_bien.ipynb` | Mediciones Apta, y diferencias por localidad, estación y temporada |
-| 3 | `03_mejoro.ipynb` | Evolución del ICA entre 2018 y 2023 y comparación con el resumen oficial |
+| 3 | `03_mejoro.ipynb` | Evolución del ICA entre 2018 y 2023 |
 
 ## Resultados principales
 
