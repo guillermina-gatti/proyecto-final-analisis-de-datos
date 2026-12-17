@@ -13,6 +13,7 @@ Análisis de la calidad del agua en la costa sur del Río de la Plata, entre Tig
 |---------|-----------|-----|
 | `agc_p_indice_riodelaplata_estac_total.csv` | ICA por localidad, estación, año y temporada | Archivo principal |
 | `agc_p_indice_ica_promedio_total_2023_2025.csv` | Porcentaje de mediciones por categoría, 2023 a 2025 | Comparación con el resumen oficial |
+| `ica_limpio.csv` | Mediciones con valor de ICA, generado por `01_limpieza` | Entrada de los notebooks 02 y 03 |
 
 ## Índice utilizado
 
@@ -48,15 +49,13 @@ Los notebooks leen los CSV desde `data/` y guardan los gráficos en `visuals/`.
 ├── notebooks/       análisis, en orden
 ├── data/            CSV originales y ica_limpio.csv
 ├── visuals/         gráficos exportados
-├── slides/          presentación
-├── powerbi/         tablero de Power BI
+├── slides/          presentación (PPTX y PDF)
 └── recursos/        glosario
 ```
 
 ## Entregables
 
-- Presentación: [slides/presentacion.pdf](slides/presentacion.pdf)
-- Tablero de Power BI: [powerbi/calidad_agua.pbix](powerbi/calidad_agua.pbix)
+- Presentación: [slides/presentacion.pdf](slides/presentacion.pdf) (versión editable en [slides/presentacion.pptx](slides/presentacion.pptx))
 - Glosario: [recursos/glosario.md](recursos/glosario.md)
 
 ## Aclaración
