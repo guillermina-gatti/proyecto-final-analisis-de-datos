@@ -1,0 +1,1350 @@
+localidad;estacion_de_monitoreo;año;temporada;ica;categoria
+Avellaneda;AV051;2013;Invierno;64.0;Muy deteriorada
+Avellaneda;AV052;2013;Invierno;72.0;Deteriorada
+Avellaneda;AV053;2013;Invierno;30.0;Extremadamente deteriorada
+Avellaneda;AV054;2013;Invierno;44.0;Extremadamente deteriorada
+Avellaneda;AV055;2013;Invierno;82.0;Levemente deteriorada
+Berazategui;BZ077;2013;Invierno;29.0;Extremadamente deteriorada
+Berazategui;BZ078;2013;Invierno;29.0;Extremadamente deteriorada
+Berazategui;BZ080;2013;Invierno;30.0;Extremadamente deteriorada
+Berisso;BS091;2013;Invierno;41.0;Extremadamente deteriorada
+Berisso;BS092;2013;Invierno;45.0;Muy deteriorada
+Berisso;BS093;2013;Invierno;33.0;Extremadamente deteriorada
+Berisso;BS093;2013;Primavera;74.0;Deteriorada
+CABA;CA041;2013;Primavera;35.0;Extremadamente deteriorada
+CABA;CA043;2013;Primavera;34.0;Extremadamente deteriorada
+CABA;CA044;2013;Primavera;38.0;Extremadamente deteriorada
+CABA;CA046;2013;Primavera;34.0;Extremadamente deteriorada
+CABA;CA047;2013;Primavera;40.0;Extremadamente deteriorada
+Ensenada;EN081;2013;Invierno;35.0;Extremadamente deteriorada
+Ensenada;EN081;2013;Primavera;54.0;Muy deteriorada
+Ensenada;EN082;2013;Invierno;33.0;Extremadamente deteriorada
+Ensenada;EN083;2013;Invierno;30.0;Extremadamente deteriorada
+Ensenada;EN084;2013;Invierno;48.0;Muy deteriorada
+Quilmes;QU061;2013;Invierno;29.0;Extremadamente deteriorada
+Quilmes;QU062;2013;Invierno;29.0;Extremadamente deteriorada
+Quilmes;QU063;2013;Invierno;30.0;Extremadamente deteriorada
+San Fernando;SF015;2013;Invierno;21.0;Extremadamente deteriorada
+San Fernando;SF015;2013;Primavera;36.0;Extremadamente deteriorada
+San Isidro;SI021;2013;Invierno;27.0;Extremadamente deteriorada
+San Isidro;SI021;2013;Primavera;35.0;Extremadamente deteriorada
+San Isidro;SI022;2013;Invierno;35.0;Extremadamente deteriorada
+San Isidro;SI022;2013;Primavera;43.0;Extremadamente deteriorada
+San Isidro;SI023;2013;Invierno;21.0;Extremadamente deteriorada
+San Isidro;SI023;2013;Primavera;24.0;Extremadamente deteriorada
+San Isidro;SI024;2013;Invierno;21.0;Extremadamente deteriorada
+San Isidro;SI024;2013;Primavera;35.0;Extremadamente deteriorada
+Tigre;TI001;2013;Invierno;62.0;Muy deteriorada
+Tigre;TI002;2013;Invierno;27.0;Extremadamente deteriorada
+Tigre;TI003;2013;Invierno;54.0;Muy deteriorada
+Tigre;TI004;2013;Invierno;26.0;Extremadamente deteriorada
+Tigre;TI005;2013;Invierno;26.0;Extremadamente deteriorada
+Tigre;TI006;2013;Invierno;50.0;Muy deteriorada
+Tigre;TI007;2013;Invierno;26.0;Extremadamente deteriorada
+Tigre;TI008;2013;Invierno;52.0;Muy deteriorada
+Tigre;TI009;2013;Invierno;54.0;Muy deteriorada
+Vicente López;VL031;2013;Invierno;21.0;Extremadamente deteriorada
+Vicente López;VL031;2013;Primavera;40.0;Extremadamente deteriorada
+Vicente López;VL032;2013;Invierno;23.0;Extremadamente deteriorada
+Vicente López;VL032;2013;Primavera;43.0;Extremadamente deteriorada
+Vicente López;VL033;2013;Invierno;21.0;Extremadamente deteriorada
+Vicente López;VL033;2013;Primavera;42.0;Extremadamente deteriorada
+Avellaneda;AV051;2014;Invierno;41.0;Extremadamente deteriorada
+Avellaneda;AV051;2014;Primavera;67.0;Deteriorada
+Avellaneda;AV051;2014;Verano;35.0;Extremadamente deteriorada
+Avellaneda;AV052;2014;Invierno;31.0;Extremadamente deteriorada
+Avellaneda;AV052;2014;Primavera;67.0;Deteriorada
+Avellaneda;AV052;2014;Verano;30.0;Extremadamente deteriorada
+Avellaneda;AV053;2014;Invierno;34.0;Extremadamente deteriorada
+Avellaneda;AV053;2014;Primavera;67.0;Deteriorada
+Avellaneda;AV053;2014;Verano;35.0;Extremadamente deteriorada
+Avellaneda;AV054;2014;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV054;2014;Primavera;62.0;Muy deteriorada
+Avellaneda;AV054;2014;Verano;36.0;Extremadamente deteriorada
+Avellaneda;AV055;2014;Invierno;30.0;Extremadamente deteriorada
+Avellaneda;AV055;2014;Primavera;67.0;Deteriorada
+Avellaneda;AV055;2014;Verano;56.0;Muy deteriorada
+Berazategui;BZ077;2014;Invierno;31.0;Extremadamente deteriorada
+Berazategui;BZ077;2014;Primavera;51.0;Muy deteriorada
+Berazategui;BZ077;2014;Verano;51.0;Muy deteriorada
+Berazategui;BZ078;2014;Invierno;28.0;Extremadamente deteriorada
+Berazategui;BZ078;2014;Primavera;37.0;Extremadamente deteriorada
+Berazategui;BZ078;2014;Verano;37.0;Extremadamente deteriorada
+Berazategui;BZ080;2014;Invierno;32.0;Extremadamente deteriorada
+Berazategui;BZ080;2014;Primavera;70.0;Deteriorada
+Berazategui;BZ080;2014;Verano;59.0;Muy deteriorada
+Berisso;BS093;2014;Invierno;46.0;Muy deteriorada
+Berisso;BS093;2014;Primavera;75.0;Deteriorada
+Berisso;BS093;2014;Verano;48.0;Muy deteriorada
+Berisso;BS094;2014;Invierno;53.0;Muy deteriorada
+Berisso;BS094;2014;Primavera;71.0;Deteriorada
+Berisso;BS094;2014;Verano;86.0;Levemente deteriorada
+Berisso;BS095;2014;Invierno;32.0;Extremadamente deteriorada
+Berisso;BS095;2014;Primavera;30.0;Extremadamente deteriorada
+Berisso;BS095;2014;Verano;40.0;Extremadamente deteriorada
+CABA;CA041;2014;Verano;31.0;Extremadamente deteriorada
+CABA;CA043;2014;Verano;31.0;Extremadamente deteriorada
+CABA;CA044;2014;Verano;30.0;Extremadamente deteriorada
+CABA;CA046;2014;Verano;38.0;Extremadamente deteriorada
+CABA;CA047;2014;Verano;41.0;Extremadamente deteriorada
+Ensenada;EN081;2014;Invierno;37.0;Extremadamente deteriorada
+Ensenada;EN081;2014;Primavera;59.0;Muy deteriorada
+Ensenada;EN081;2014;Verano;57.0;Muy deteriorada
+Ensenada;EN082;2014;Invierno;48.0;Muy deteriorada
+Ensenada;EN082;2014;Primavera;71.0;Deteriorada
+Ensenada;EN082;2014;Verano;69.0;Deteriorada
+Ensenada;EN083;2014;Invierno;31.0;Extremadamente deteriorada
+Ensenada;EN083;2014;Primavera;31.0;Extremadamente deteriorada
+Ensenada;EN083;2014;Verano;33.0;Extremadamente deteriorada
+Ensenada;EN084;2014;Invierno;52.0;Muy deteriorada
+Ensenada;EN084;2014;Primavera;65.0;Deteriorada
+Ensenada;EN084;2014;Verano;86.0;Levemente deteriorada
+Quilmes;QU061;2014;Verano;84.0;Levemente deteriorada
+Quilmes;QU062;2014;Verano;84.0;Levemente deteriorada
+Quilmes;QU063;2014;Verano;65.0;Deteriorada
+San Fernando;SF015;2014;Invierno;66.0;Deteriorada
+San Fernando;SF015;2014;Primavera;42.0;Extremadamente deteriorada
+San Fernando;SF015;2014;Verano;31.0;Extremadamente deteriorada
+San Isidro;SI021;2014;Invierno;56.0;Muy deteriorada
+San Isidro;SI021;2014;Primavera;61.0;Muy deteriorada
+San Isidro;SI021;2014;Verano;75.0;Deteriorada
+San Isidro;SI022;2014;Invierno;56.0;Muy deteriorada
+San Isidro;SI022;2014;Primavera;42.0;Extremadamente deteriorada
+San Isidro;SI022;2014;Verano;84.0;Levemente deteriorada
+San Isidro;SI023;2014;Invierno;45.0;Muy deteriorada
+San Isidro;SI023;2014;Primavera;31.0;Extremadamente deteriorada
+San Isidro;SI023;2014;Verano;42.0;Extremadamente deteriorada
+San Isidro;SI024;2014;Invierno;57.0;Muy deteriorada
+San Isidro;SI024;2014;Primavera;42.0;Extremadamente deteriorada
+San Isidro;SI024;2014;Verano;38.0;Extremadamente deteriorada
+Tigre;TI001;2014;Invierno;86.0;Levemente deteriorada
+Tigre;TI001;2014;Primavera;71.0;Deteriorada
+Tigre;TI001;2014;Verano;61.0;Muy deteriorada
+Tigre;TI002;2014;Invierno;65.0;Deteriorada
+Tigre;TI002;2014;Primavera;30.0;Extremadamente deteriorada
+Tigre;TI002;2014;Verano;30.0;Extremadamente deteriorada
+Tigre;TI003;2014;Invierno;63.0;Muy deteriorada
+Tigre;TI003;2014;Primavera;46.0;Muy deteriorada
+Tigre;TI003;2014;Verano;53.0;Muy deteriorada
+Tigre;TI004;2014;Invierno;69.0;Deteriorada
+Tigre;TI004;2014;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI004;2014;Verano;32.0;Extremadamente deteriorada
+Tigre;TI005;2014;Invierno;57.0;Muy deteriorada
+Tigre;TI005;2014;Primavera;32.0;Extremadamente deteriorada
+Tigre;TI005;2014;Verano;37.0;Extremadamente deteriorada
+Tigre;TI006;2014;Invierno;69.0;Deteriorada
+Tigre;TI006;2014;Primavera;70.0;Deteriorada
+Tigre;TI006;2014;Verano;54.0;Muy deteriorada
+Tigre;TI007;2014;Invierno;66.0;Deteriorada
+Tigre;TI007;2014;Primavera;35.0;Extremadamente deteriorada
+Tigre;TI007;2014;Verano;35.0;Extremadamente deteriorada
+Tigre;TI008;2014;Invierno;72.0;Deteriorada
+Tigre;TI008;2014;Primavera;72.0;Deteriorada
+Tigre;TI008;2014;Verano;75.0;Deteriorada
+Tigre;TI009;2014;Invierno;72.0;Deteriorada
+Tigre;TI009;2014;Primavera;57.0;Muy deteriorada
+Tigre;TI009;2014;Verano;59.0;Muy deteriorada
+Vicente López;VL031;2014;Invierno;58.0;Muy deteriorada
+Vicente López;VL031;2014;Primavera;43.0;Extremadamente deteriorada
+Vicente López;VL031;2014;Verano;37.0;Extremadamente deteriorada
+Vicente López;VL032;2014;Invierno;69.0;Deteriorada
+Vicente López;VL032;2014;Primavera;30.0;Extremadamente deteriorada
+Vicente López;VL032;2014;Verano;42.0;Extremadamente deteriorada
+Vicente López;VL033;2014;Invierno;69.0;Deteriorada
+Vicente López;VL033;2014;Primavera;83.0;Levemente deteriorada
+Vicente López;VL033;2014;Verano;41.0;Extremadamente deteriorada
+Avellaneda;AV051;2016;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV051;2016;Otoño;36.0;Extremadamente deteriorada
+Avellaneda;AV051;2016;Primavera;19.0;Extremadamente deteriorada
+Avellaneda;AV051;2016;Verano;41.0;Extremadamente deteriorada
+Avellaneda;AV052;2016;Invierno;43.0;Extremadamente deteriorada
+Avellaneda;AV052;2016;Otoño;27.0;Extremadamente deteriorada
+Avellaneda;AV052;2016;Primavera;24.0;Extremadamente deteriorada
+Avellaneda;AV052;2016;Verano;40.0;Extremadamente deteriorada
+Avellaneda;AV053;2016;Invierno;35.0;Extremadamente deteriorada
+Avellaneda;AV053;2016;Otoño;38.0;Extremadamente deteriorada
+Avellaneda;AV053;2016;Primavera;30.0;Extremadamente deteriorada
+Avellaneda;AV053;2016;Verano;30.0;Extremadamente deteriorada
+Avellaneda;AV054;2016;Invierno;31.0;Extremadamente deteriorada
+Avellaneda;AV054;2016;Otoño;34.0;Extremadamente deteriorada
+Avellaneda;AV054;2016;Primavera;20.0;Extremadamente deteriorada
+Avellaneda;AV054;2016;Verano;40.0;Extremadamente deteriorada
+Avellaneda;AV055;2016;Invierno;29.0;Extremadamente deteriorada
+Avellaneda;AV055;2016;Otoño;32.0;Extremadamente deteriorada
+Avellaneda;AV055;2016;Primavera;44.0;Extremadamente deteriorada
+Avellaneda;AV055;2016;Verano;30.0;Extremadamente deteriorada
+Berazategui;BZ077;2016;Invierno;100.0;Apta
+Berazategui;BZ077;2016;Otoño;79.0;Deteriorada
+Berazategui;BZ077;2016;Primavera;52.0;Muy deteriorada
+Berazategui;BZ077;2016;Verano;44.0;Extremadamente deteriorada
+Berazategui;BZ078;2016;Invierno;21.0;Extremadamente deteriorada
+Berazategui;BZ078;2016;Otoño;43.0;Extremadamente deteriorada
+Berazategui;BZ078;2016;Primavera;26.0;Extremadamente deteriorada
+Berazategui;BZ078;2016;Verano;42.0;Extremadamente deteriorada
+Berazategui;BZ080;2016;Invierno;41.0;Extremadamente deteriorada
+Berazategui;BZ080;2016;Otoño;53.0;Muy deteriorada
+Berazategui;BZ080;2016;Primavera;65.0;Deteriorada
+Berazategui;BZ080;2016;Verano;57.0;Muy deteriorada
+Berisso;BS091;2016;Primavera;42.0;Extremadamente deteriorada
+Berisso;BS092;2016;Primavera;27.0;Extremadamente deteriorada
+Berisso;BS093;2016;Invierno;60.0;Muy deteriorada
+Berisso;BS093;2016;Otoño;60.0;Muy deteriorada
+Berisso;BS093;2016;Primavera;56.0;Muy deteriorada
+Berisso;BS093;2016;Verano;35.0;Extremadamente deteriorada
+Berisso;BS094;2016;Invierno;65.0;Deteriorada
+Berisso;BS094;2016;Otoño;32.0;Extremadamente deteriorada
+Berisso;BS094;2016;Verano;57.0;Muy deteriorada
+Berisso;BS095;2016;Otoño;16.0;Extremadamente deteriorada
+CABA;CA041;2016;Invierno;39.0;Extremadamente deteriorada
+CABA;CA041;2016;Otoño;39.0;Extremadamente deteriorada
+CABA;CA041;2016;Primavera;21.0;Extremadamente deteriorada
+CABA;CA041;2016;Verano;31.0;Extremadamente deteriorada
+CABA;CA044;2016;Invierno;33.0;Extremadamente deteriorada
+CABA;CA044;2016;Otoño;40.0;Extremadamente deteriorada
+CABA;CA044;2016;Primavera;30.0;Extremadamente deteriorada
+CABA;CA044;2016;Verano;32.0;Extremadamente deteriorada
+CABA;CA046;2016;Invierno;33.0;Extremadamente deteriorada
+CABA;CA046;2016;Otoño;33.0;Extremadamente deteriorada
+CABA;CA046;2016;Primavera;33.0;Extremadamente deteriorada
+CABA;CA046;2016;Verano;39.0;Extremadamente deteriorada
+CABA;CA047;2016;Invierno;33.0;Extremadamente deteriorada
+CABA;CA047;2016;Otoño;34.0;Extremadamente deteriorada
+CABA;CA047;2016;Primavera;50.0;Muy deteriorada
+CABA;CA047;2016;Verano;31.0;Extremadamente deteriorada
+Ensenada;EN081;2016;Invierno;69.0;Deteriorada
+Ensenada;EN081;2016;Otoño;50.0;Muy deteriorada
+Ensenada;EN081;2016;Primavera;46.0;Muy deteriorada
+Ensenada;EN081;2016;Verano;41.0;Extremadamente deteriorada
+Ensenada;EN082;2016;Invierno;100.0;Apta
+Ensenada;EN082;2016;Otoño;81.0;Levemente deteriorada
+Ensenada;EN082;2016;Primavera;65.0;Deteriorada
+Ensenada;EN082;2016;Verano;42.0;Extremadamente deteriorada
+Ensenada;EN083;2016;Invierno;51.0;Muy deteriorada
+Ensenada;EN083;2016;Otoño;46.0;Muy deteriorada
+Ensenada;EN083;2016;Primavera;27.0;Extremadamente deteriorada
+Ensenada;EN083;2016;Verano;34.0;Extremadamente deteriorada
+Ensenada;EN084;2016;Invierno;100.0;Apta
+Ensenada;EN084;2016;Otoño;50.0;Muy deteriorada
+Ensenada;EN084;2016;Primavera;43.0;Extremadamente deteriorada
+Ensenada;EN084;2016;Verano;44.0;Extremadamente deteriorada
+Quilmes;QU061;2016;Invierno;50.0;Muy deteriorada
+Quilmes;QU061;2016;Otoño;19.0;Extremadamente deteriorada
+Quilmes;QU061;2016;Primavera;40.0;Extremadamente deteriorada
+Quilmes;QU061;2016;Verano;34.0;Extremadamente deteriorada
+Quilmes;QU062;2016;Invierno;43.0;Extremadamente deteriorada
+Quilmes;QU062;2016;Otoño;21.0;Extremadamente deteriorada
+Quilmes;QU062;2016;Primavera;40.0;Extremadamente deteriorada
+Quilmes;QU062;2016;Verano;41.0;Extremadamente deteriorada
+Quilmes;QU063;2016;Invierno;49.0;Muy deteriorada
+Quilmes;QU063;2016;Otoño;20.0;Extremadamente deteriorada
+Quilmes;QU063;2016;Primavera;33.0;Extremadamente deteriorada
+Quilmes;QU063;2016;Verano;41.0;Extremadamente deteriorada
+San Fernando;SF015;2016;Otoño;40.0;Extremadamente deteriorada
+San Fernando;SF015;2016;Verano;30.0;Extremadamente deteriorada
+San Isidro;SI021;2016;Invierno;22.0;Extremadamente deteriorada
+San Isidro;SI021;2016;Otoño;88.0;Levemente deteriorada
+San Isidro;SI021;2016;Primavera;24.0;Extremadamente deteriorada
+San Isidro;SI021;2016;Verano;59.0;Muy deteriorada
+San Isidro;SI022;2016;Invierno;36.0;Extremadamente deteriorada
+San Isidro;SI022;2016;Otoño;72.0;Deteriorada
+San Isidro;SI022;2016;Primavera;40.0;Extremadamente deteriorada
+San Isidro;SI022;2016;Verano;46.0;Muy deteriorada
+San Isidro;SI023;2016;Invierno;16.0;Extremadamente deteriorada
+San Isidro;SI023;2016;Otoño;34.0;Extremadamente deteriorada
+San Isidro;SI023;2016;Primavera;30.0;Extremadamente deteriorada
+San Isidro;SI023;2016;Verano;27.0;Extremadamente deteriorada
+San Isidro;SI024;2016;Invierno;31.0;Extremadamente deteriorada
+San Isidro;SI024;2016;Otoño;45.0;Muy deteriorada
+San Isidro;SI024;2016;Primavera;39.0;Extremadamente deteriorada
+San Isidro;SI024;2016;Verano;34.0;Extremadamente deteriorada
+Tigre;TI001;2016;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI001;2016;Otoño;51.0;Muy deteriorada
+Tigre;TI001;2016;Primavera;18.0;Extremadamente deteriorada
+Tigre;TI001;2016;Verano;31.0;Extremadamente deteriorada
+Tigre;TI002;2016;Invierno;31.0;Extremadamente deteriorada
+Tigre;TI002;2016;Otoño;79.0;Deteriorada
+Tigre;TI002;2016;Primavera;20.0;Extremadamente deteriorada
+Tigre;TI002;2016;Verano;32.0;Extremadamente deteriorada
+Tigre;TI003;2016;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI003;2016;Otoño;79.0;Deteriorada
+Tigre;TI003;2016;Primavera;18.0;Extremadamente deteriorada
+Tigre;TI003;2016;Verano;32.0;Extremadamente deteriorada
+Tigre;TI004;2016;Invierno;18.0;Extremadamente deteriorada
+Tigre;TI004;2016;Otoño;32.0;Extremadamente deteriorada
+Tigre;TI004;2016;Primavera;19.0;Extremadamente deteriorada
+Tigre;TI004;2016;Verano;18.0;Extremadamente deteriorada
+Tigre;TI005;2016;Invierno;31.0;Extremadamente deteriorada
+Tigre;TI005;2016;Otoño;17.0;Extremadamente deteriorada
+Tigre;TI005;2016;Primavera;16.0;Extremadamente deteriorada
+Tigre;TI005;2016;Verano;16.0;Extremadamente deteriorada
+Tigre;TI006;2016;Invierno;33.0;Extremadamente deteriorada
+Tigre;TI006;2016;Otoño;35.0;Extremadamente deteriorada
+Tigre;TI006;2016;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI006;2016;Verano;30.0;Extremadamente deteriorada
+Tigre;TI007;2016;Invierno;17.0;Extremadamente deteriorada
+Tigre;TI007;2016;Otoño;42.0;Extremadamente deteriorada
+Tigre;TI007;2016;Primavera;21.0;Extremadamente deteriorada
+Tigre;TI007;2016;Verano;16.0;Extremadamente deteriorada
+Tigre;TI008;2016;Invierno;31.0;Extremadamente deteriorada
+Tigre;TI008;2016;Otoño;79.0;Deteriorada
+Tigre;TI008;2016;Primavera;20.0;Extremadamente deteriorada
+Tigre;TI008;2016;Verano;43.0;Extremadamente deteriorada
+Tigre;TI009;2016;Invierno;33.0;Extremadamente deteriorada
+Tigre;TI009;2016;Otoño;60.0;Muy deteriorada
+Tigre;TI009;2016;Primavera;22.0;Extremadamente deteriorada
+Tigre;TI009;2016;Verano;42.0;Extremadamente deteriorada
+Vicente López;VL031;2016;Invierno;40.0;Extremadamente deteriorada
+Vicente López;VL031;2016;Otoño;43.0;Extremadamente deteriorada
+Vicente López;VL031;2016;Primavera;46.0;Muy deteriorada
+Vicente López;VL031;2016;Verano;40.0;Extremadamente deteriorada
+Vicente López;VL032;2016;Invierno;33.0;Extremadamente deteriorada
+Vicente López;VL032;2016;Otoño;49.0;Muy deteriorada
+Vicente López;VL032;2016;Primavera;42.0;Extremadamente deteriorada
+Vicente López;VL032;2016;Verano;34.0;Extremadamente deteriorada
+Vicente López;VL033;2016;Invierno;39.0;Extremadamente deteriorada
+Vicente López;VL033;2016;Otoño;47.0;Muy deteriorada
+Vicente López;VL033;2016;Primavera;31.0;Extremadamente deteriorada
+Vicente López;VL033;2016;Verano;40.0;Extremadamente deteriorada
+Avellaneda;AV051;2017;Invierno;34.0;Extremadamente deteriorada
+Avellaneda;AV051;2017;Otoño;27.0;Extremadamente deteriorada
+Avellaneda;AV051;2017;Primavera;42.0;Extremadamente deteriorada
+Avellaneda;AV051;2017;Verano;39.0;Extremadamente deteriorada
+Avellaneda;AV052;2017;Invierno;40.0;Extremadamente deteriorada
+Avellaneda;AV052;2017;Otoño;33.0;Extremadamente deteriorada
+Avellaneda;AV052;2017;Primavera;45.0;Muy deteriorada
+Avellaneda;AV052;2017;Verano;35.0;Extremadamente deteriorada
+Avellaneda;AV053;2017;Invierno;45.0;Muy deteriorada
+Avellaneda;AV053;2017;Otoño;40.0;Extremadamente deteriorada
+Avellaneda;AV053;2017;Primavera;40.0;Extremadamente deteriorada
+Avellaneda;AV053;2017;Verano;31.0;Extremadamente deteriorada
+Avellaneda;AV054;2017;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV054;2017;Otoño;18.0;Extremadamente deteriorada
+Avellaneda;AV054;2017;Primavera;37.0;Extremadamente deteriorada
+Avellaneda;AV054;2017;Verano;17.0;Extremadamente deteriorada
+Avellaneda;AV055;2017;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV055;2017;Otoño;27.0;Extremadamente deteriorada
+Avellaneda;AV055;2017;Primavera;39.0;Extremadamente deteriorada
+Avellaneda;AV055;2017;Verano;33.0;Extremadamente deteriorada
+Berazategui;BZ077;2017;Invierno;41.0;Extremadamente deteriorada
+Berazategui;BZ077;2017;Otoño;34.0;Extremadamente deteriorada
+Berazategui;BZ077;2017;Primavera;45.0;Muy deteriorada
+Berazategui;BZ078;2017;Invierno;35.0;Extremadamente deteriorada
+Berazategui;BZ078;2017;Otoño;32.0;Extremadamente deteriorada
+Berazategui;BZ078;2017;Primavera;44.0;Extremadamente deteriorada
+Berazategui;BZ078;2017;Verano;43.0;Extremadamente deteriorada
+Berazategui;BZ080;2017;Invierno;63.0;Muy deteriorada
+Berazategui;BZ080;2017;Otoño;44.0;Extremadamente deteriorada
+Berazategui;BZ080;2017;Primavera;44.0;Extremadamente deteriorada
+Berazategui;BZ080;2017;Verano;46.0;Muy deteriorada
+Berisso;BS091;2017;Otoño;42.0;Extremadamente deteriorada
+Berisso;BS091;2017;Primavera;35.0;Extremadamente deteriorada
+Berisso;BS092;2017;Primavera;45.0;Muy deteriorada
+Berisso;BS093;2017;Otoño;83.0;Levemente deteriorada
+Berisso;BS093;2017;Primavera;55.0;Muy deteriorada
+Berisso;BS093;2017;Verano;37.0;Extremadamente deteriorada
+Berisso;BS094;2017;Verano;47.0;Muy deteriorada
+Berisso;BS095;2017;Otoño;25.0;Extremadamente deteriorada
+Berisso;BS095;2017;Verano;25.0;Extremadamente deteriorada
+CABA;CA041;2017;Invierno;72.0;Deteriorada
+CABA;CA041;2017;Otoño;59.0;Muy deteriorada
+CABA;CA041;2017;Primavera;36.0;Extremadamente deteriorada
+CABA;CA041;2017;Verano;41.0;Extremadamente deteriorada
+CABA;CA044;2017;Invierno;48.0;Muy deteriorada
+CABA;CA044;2017;Otoño;58.0;Muy deteriorada
+CABA;CA044;2017;Primavera;36.0;Extremadamente deteriorada
+CABA;CA044;2017;Verano;33.0;Extremadamente deteriorada
+CABA;CA046;2017;Invierno;39.0;Extremadamente deteriorada
+CABA;CA046;2017;Otoño;35.0;Extremadamente deteriorada
+CABA;CA046;2017;Primavera;33.0;Extremadamente deteriorada
+CABA;CA046;2017;Verano;38.0;Extremadamente deteriorada
+CABA;CA047;2017;Invierno;55.0;Muy deteriorada
+CABA;CA047;2017;Otoño;44.0;Extremadamente deteriorada
+CABA;CA047;2017;Primavera;36.0;Extremadamente deteriorada
+CABA;CA047;2017;Verano;43.0;Extremadamente deteriorada
+Ensenada;EN081;2017;Invierno;63.0;Muy deteriorada
+Ensenada;EN081;2017;Otoño;79.0;Deteriorada
+Ensenada;EN081;2017;Primavera;48.0;Muy deteriorada
+Ensenada;EN081;2017;Verano;48.0;Muy deteriorada
+Ensenada;EN082;2017;Invierno;78.0;Deteriorada
+Ensenada;EN082;2017;Otoño;60.0;Muy deteriorada
+Ensenada;EN082;2017;Primavera;55.0;Muy deteriorada
+Ensenada;EN082;2017;Verano;49.0;Muy deteriorada
+Ensenada;EN083;2017;Invierno;38.0;Extremadamente deteriorada
+Ensenada;EN083;2017;Otoño;31.0;Extremadamente deteriorada
+Ensenada;EN083;2017;Primavera;37.0;Extremadamente deteriorada
+Ensenada;EN083;2017;Verano;25.0;Extremadamente deteriorada
+Ensenada;EN084;2017;Invierno;56.0;Muy deteriorada
+Ensenada;EN084;2017;Otoño;63.0;Muy deteriorada
+Ensenada;EN084;2017;Primavera;57.0;Muy deteriorada
+Ensenada;EN084;2017;Verano;48.0;Muy deteriorada
+Quilmes;QU061;2017;Invierno;41.0;Extremadamente deteriorada
+Quilmes;QU061;2017;Otoño;66.0;Deteriorada
+Quilmes;QU062;2017;Invierno;59.0;Muy deteriorada
+Quilmes;QU062;2017;Otoño;78.0;Deteriorada
+Quilmes;QU062;2017;Primavera;48.0;Muy deteriorada
+Quilmes;QU062;2017;Verano;45.0;Muy deteriorada
+Quilmes;QU063;2017;Invierno;69.0;Deteriorada
+Quilmes;QU063;2017;Otoño;71.0;Deteriorada
+Quilmes;QU063;2017;Primavera;50.0;Muy deteriorada
+San Fernando;SF015;2017;Invierno;32.0;Extremadamente deteriorada
+San Fernando;SF015;2017;Primavera;40.0;Extremadamente deteriorada
+San Isidro;SI021;2017;Invierno;68.0;Deteriorada
+San Isidro;SI021;2017;Otoño;58.0;Muy deteriorada
+San Isidro;SI021;2017;Primavera;45.0;Muy deteriorada
+San Isidro;SI021;2017;Verano;53.0;Muy deteriorada
+San Isidro;SI022;2017;Invierno;67.0;Deteriorada
+San Isidro;SI022;2017;Otoño;58.0;Muy deteriorada
+San Isidro;SI022;2017;Primavera;45.0;Muy deteriorada
+San Isidro;SI022;2017;Verano;44.0;Extremadamente deteriorada
+San Isidro;SI023;2017;Invierno;46.0;Muy deteriorada
+San Isidro;SI023;2017;Otoño;32.0;Extremadamente deteriorada
+San Isidro;SI023;2017;Primavera;29.0;Extremadamente deteriorada
+San Isidro;SI023;2017;Verano;30.0;Extremadamente deteriorada
+San Isidro;SI024;2017;Invierno;53.0;Muy deteriorada
+San Isidro;SI024;2017;Otoño;44.0;Extremadamente deteriorada
+San Isidro;SI024;2017;Primavera;37.0;Extremadamente deteriorada
+San Isidro;SI024;2017;Verano;42.0;Extremadamente deteriorada
+Tigre;TI001;2017;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI001;2017;Otoño;43.0;Extremadamente deteriorada
+Tigre;TI001;2017;Primavera;38.0;Extremadamente deteriorada
+Tigre;TI001;2017;Verano;43.0;Extremadamente deteriorada
+Tigre;TI002;2017;Invierno;37.0;Extremadamente deteriorada
+Tigre;TI002;2017;Otoño;27.0;Extremadamente deteriorada
+Tigre;TI002;2017;Primavera;33.0;Extremadamente deteriorada
+Tigre;TI002;2017;Verano;32.0;Extremadamente deteriorada
+Tigre;TI003;2017;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI003;2017;Otoño;43.0;Extremadamente deteriorada
+Tigre;TI003;2017;Primavera;41.0;Extremadamente deteriorada
+Tigre;TI003;2017;Verano;46.0;Muy deteriorada
+Tigre;TI004;2017;Invierno;37.0;Extremadamente deteriorada
+Tigre;TI004;2017;Otoño;29.0;Extremadamente deteriorada
+Tigre;TI004;2017;Primavera;36.0;Extremadamente deteriorada
+Tigre;TI004;2017;Verano;25.0;Extremadamente deteriorada
+Tigre;TI005;2017;Invierno;34.0;Extremadamente deteriorada
+Tigre;TI005;2017;Otoño;35.0;Extremadamente deteriorada
+Tigre;TI005;2017;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI005;2017;Verano;27.0;Extremadamente deteriorada
+Tigre;TI006;2017;Invierno;44.0;Extremadamente deteriorada
+Tigre;TI006;2017;Otoño;46.0;Muy deteriorada
+Tigre;TI006;2017;Primavera;60.0;Muy deteriorada
+Tigre;TI006;2017;Verano;27.0;Extremadamente deteriorada
+Tigre;TI007;2017;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI007;2017;Otoño;43.0;Extremadamente deteriorada
+Tigre;TI007;2017;Primavera;35.0;Extremadamente deteriorada
+Tigre;TI007;2017;Verano;27.0;Extremadamente deteriorada
+Tigre;TI008;2017;Invierno;40.0;Extremadamente deteriorada
+Tigre;TI008;2017;Otoño;48.0;Muy deteriorada
+Tigre;TI008;2017;Primavera;38.0;Extremadamente deteriorada
+Tigre;TI008;2017;Verano;53.0;Muy deteriorada
+Tigre;TI009;2017;Invierno;42.0;Extremadamente deteriorada
+Tigre;TI009;2017;Otoño;36.0;Extremadamente deteriorada
+Tigre;TI009;2017;Primavera;37.0;Extremadamente deteriorada
+Tigre;TI009;2017;Verano;45.0;Muy deteriorada
+Vicente López;VL031;2017;Invierno;36.0;Extremadamente deteriorada
+Vicente López;VL031;2017;Otoño;47.0;Muy deteriorada
+Vicente López;VL031;2017;Primavera;39.0;Extremadamente deteriorada
+Vicente López;VL031;2017;Verano;41.0;Extremadamente deteriorada
+Vicente López;VL032;2017;Invierno;31.0;Extremadamente deteriorada
+Vicente López;VL032;2017;Otoño;46.0;Muy deteriorada
+Vicente López;VL032;2017;Primavera;33.0;Extremadamente deteriorada
+Vicente López;VL032;2017;Verano;42.0;Extremadamente deteriorada
+Vicente López;VL033;2017;Invierno;45.0;Muy deteriorada
+Vicente López;VL033;2017;Otoño;51.0;Muy deteriorada
+Vicente López;VL033;2017;Primavera;38.0;Extremadamente deteriorada
+Vicente López;VL033;2017;Verano;31.0;Extremadamente deteriorada
+Avellaneda;AV051;2018;Invierno;68.0;Deteriorada
+Avellaneda;AV051;2018;Otoño;42.0;Extremadamente deteriorada
+Avellaneda;AV051;2018;Primavera;47.0;Muy deteriorada
+Avellaneda;AV051;2018;Verano;41.0;Extremadamente deteriorada
+Avellaneda;AV052;2018;Invierno;65.0;Deteriorada
+Avellaneda;AV052;2018;Otoño;58.0;Muy deteriorada
+Avellaneda;AV052;2018;Primavera;67.0;Deteriorada
+Avellaneda;AV052;2018;Verano;45.0;Muy deteriorada
+Avellaneda;AV053;2018;Invierno;60.0;Muy deteriorada
+Avellaneda;AV053;2018;Otoño;55.0;Muy deteriorada
+Avellaneda;AV053;2018;Primavera;53.0;Muy deteriorada
+Avellaneda;AV053;2018;Verano;50.0;Muy deteriorada
+Avellaneda;AV054;2018;Invierno;54.0;Muy deteriorada
+Avellaneda;AV054;2018;Otoño;40.0;Extremadamente deteriorada
+Avellaneda;AV054;2018;Primavera;52.0;Muy deteriorada
+Avellaneda;AV054;2018;Verano;40.0;Extremadamente deteriorada
+Avellaneda;AV055;2018;Invierno;61.0;Muy deteriorada
+Avellaneda;AV055;2018;Otoño;47.0;Muy deteriorada
+Avellaneda;AV055;2018;Primavera;59.0;Muy deteriorada
+Avellaneda;AV055;2018;Verano;48.0;Muy deteriorada
+Berazategui;BZ077;2018;Primavera;49.0;Muy deteriorada
+Berazategui;BZ077;2018;Verano;57.0;Muy deteriorada
+Berazategui;BZ078;2018;Invierno;40.0;Extremadamente deteriorada
+Berazategui;BZ078;2018;Otoño;53.0;Muy deteriorada
+Berazategui;BZ078;2018;Primavera;49.0;Muy deteriorada
+Berazategui;BZ078;2018;Verano;41.0;Extremadamente deteriorada
+Berazategui;BZ080;2018;Invierno;49.0;Muy deteriorada
+Berazategui;BZ080;2018;Otoño;59.0;Muy deteriorada
+Berazategui;BZ080;2018;Primavera;53.0;Muy deteriorada
+Berazategui;BZ080;2018;Verano;42.0;Extremadamente deteriorada
+Berisso;BS091;2018;Invierno;33.0;Extremadamente deteriorada
+Berisso;BS091;2018;Otoño;50.0;Muy deteriorada
+Berisso;BS091;2018;Primavera;42.0;Extremadamente deteriorada
+Berisso;BS091;2018;Verano;48.0;Muy deteriorada
+Berisso;BS092;2018;Invierno;38.0;Extremadamente deteriorada
+Berisso;BS092;2018;Otoño;61.0;Muy deteriorada
+Berisso;BS092;2018;Primavera;43.0;Extremadamente deteriorada
+Berisso;BS092;2018;Verano;47.0;Muy deteriorada
+Berisso;BS093;2018;Invierno;43.0;Extremadamente deteriorada
+Berisso;BS093;2018;Otoño;65.0;Deteriorada
+Berisso;BS093;2018;Primavera;54.0;Muy deteriorada
+Berisso;BS093;2018;Verano;44.0;Extremadamente deteriorada
+Berisso;BS094;2018;Invierno;59.0;Muy deteriorada
+Berisso;BS094;2018;Otoño;58.0;Muy deteriorada
+Berisso;BS094;2018;Primavera;59.0;Muy deteriorada
+Berisso;BS094;2018;Verano;47.0;Muy deteriorada
+Berisso;BS095;2018;Invierno;27.0;Extremadamente deteriorada
+Berisso;BS095;2018;Otoño;37.0;Extremadamente deteriorada
+Berisso;BS095;2018;Primavera;43.0;Extremadamente deteriorada
+Berisso;BS095;2018;Verano;53.0;Muy deteriorada
+CABA;CA041;2018;Otoño;39.0;Extremadamente deteriorada
+CABA;CA041;2018;Primavera;36.0;Extremadamente deteriorada
+CABA;CA041;2018;Verano;38.0;Extremadamente deteriorada
+CABA;CA044;2018;Otoño;46.0;Muy deteriorada
+CABA;CA044;2018;Primavera;37.0;Extremadamente deteriorada
+CABA;CA044;2018;Verano;48.0;Muy deteriorada
+CABA;CA046;2018;Otoño;39.0;Extremadamente deteriorada
+CABA;CA046;2018;Primavera;32.0;Extremadamente deteriorada
+CABA;CA046;2018;Verano;40.0;Extremadamente deteriorada
+CABA;CA047;2018;Otoño;58.0;Muy deteriorada
+CABA;CA047;2018;Primavera;57.0;Muy deteriorada
+CABA;CA047;2018;Verano;46.0;Muy deteriorada
+Ensenada;EN081;2018;Invierno;61.0;Muy deteriorada
+Ensenada;EN081;2018;Otoño;61.0;Muy deteriorada
+Ensenada;EN081;2018;Primavera;59.0;Muy deteriorada
+Ensenada;EN081;2018;Verano;42.0;Extremadamente deteriorada
+Ensenada;EN082;2018;Invierno;49.0;Muy deteriorada
+Ensenada;EN082;2018;Otoño;62.0;Muy deteriorada
+Ensenada;EN082;2018;Primavera;66.0;Deteriorada
+Ensenada;EN082;2018;Verano;52.0;Muy deteriorada
+Ensenada;EN083;2018;Invierno;37.0;Extremadamente deteriorada
+Ensenada;EN083;2018;Otoño;56.0;Muy deteriorada
+Ensenada;EN083;2018;Primavera;63.0;Muy deteriorada
+Ensenada;EN083;2018;Verano;39.0;Extremadamente deteriorada
+Ensenada;EN084;2018;Invierno;70.0;Deteriorada
+Ensenada;EN084;2018;Otoño;71.0;Deteriorada
+Ensenada;EN084;2018;Primavera;66.0;Deteriorada
+Ensenada;EN084;2018;Verano;35.0;Extremadamente deteriorada
+Quilmes;QU061;2018;Invierno;57.0;Muy deteriorada
+Quilmes;QU061;2018;Otoño;48.0;Muy deteriorada
+Quilmes;QU061;2018;Primavera;54.0;Muy deteriorada
+Quilmes;QU062;2018;Invierno;54.0;Muy deteriorada
+Quilmes;QU062;2018;Otoño;51.0;Muy deteriorada
+Quilmes;QU062;2018;Primavera;50.0;Muy deteriorada
+Quilmes;QU063;2018;Invierno;44.0;Extremadamente deteriorada
+Quilmes;QU063;2018;Otoño;53.0;Muy deteriorada
+Quilmes;QU063;2018;Primavera;44.0;Extremadamente deteriorada
+San Fernando;SF015;2018;Invierno;53.0;Muy deteriorada
+San Fernando;SF015;2018;Otoño;53.0;Muy deteriorada
+San Fernando;SF015;2018;Primavera;38.0;Extremadamente deteriorada
+San Isidro;SI021;2018;Invierno;61.0;Muy deteriorada
+San Isidro;SI021;2018;Otoño;62.0;Muy deteriorada
+San Isidro;SI021;2018;Primavera;51.0;Muy deteriorada
+San Isidro;SI021;2018;Verano;60.0;Muy deteriorada
+San Isidro;SI022;2018;Invierno;57.0;Muy deteriorada
+San Isidro;SI022;2018;Otoño;63.0;Muy deteriorada
+San Isidro;SI022;2018;Primavera;44.0;Extremadamente deteriorada
+San Isidro;SI022;2018;Verano;59.0;Muy deteriorada
+San Isidro;SI023;2018;Invierno;39.0;Extremadamente deteriorada
+San Isidro;SI023;2018;Otoño;38.0;Extremadamente deteriorada
+San Isidro;SI023;2018;Primavera;41.0;Extremadamente deteriorada
+San Isidro;SI023;2018;Verano;49.0;Muy deteriorada
+San Isidro;SI024;2018;Invierno;38.0;Extremadamente deteriorada
+San Isidro;SI024;2018;Otoño;39.0;Extremadamente deteriorada
+San Isidro;SI024;2018;Primavera;48.0;Muy deteriorada
+San Isidro;SI024;2018;Verano;52.0;Muy deteriorada
+Tigre;TI001;2018;Invierno;61.0;Muy deteriorada
+Tigre;TI001;2018;Otoño;62.0;Muy deteriorada
+Tigre;TI001;2018;Primavera;67.0;Deteriorada
+Tigre;TI001;2018;Verano;36.0;Extremadamente deteriorada
+Tigre;TI002;2018;Invierno;46.0;Muy deteriorada
+Tigre;TI002;2018;Otoño;44.0;Extremadamente deteriorada
+Tigre;TI002;2018;Primavera;44.0;Extremadamente deteriorada
+Tigre;TI002;2018;Verano;39.0;Extremadamente deteriorada
+Tigre;TI003;2018;Invierno;49.0;Muy deteriorada
+Tigre;TI003;2018;Otoño;55.0;Muy deteriorada
+Tigre;TI003;2018;Primavera;45.0;Muy deteriorada
+Tigre;TI003;2018;Verano;42.0;Extremadamente deteriorada
+Tigre;TI004;2018;Invierno;48.0;Muy deteriorada
+Tigre;TI004;2018;Otoño;47.0;Muy deteriorada
+Tigre;TI004;2018;Primavera;37.0;Extremadamente deteriorada
+Tigre;TI004;2018;Verano;35.0;Extremadamente deteriorada
+Tigre;TI005;2018;Invierno;47.0;Muy deteriorada
+Tigre;TI005;2018;Otoño;44.0;Extremadamente deteriorada
+Tigre;TI005;2018;Primavera;38.0;Extremadamente deteriorada
+Tigre;TI005;2018;Verano;40.0;Extremadamente deteriorada
+Tigre;TI006;2018;Invierno;43.0;Extremadamente deteriorada
+Tigre;TI006;2018;Otoño;52.0;Muy deteriorada
+Tigre;TI006;2018;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI006;2018;Verano;44.0;Extremadamente deteriorada
+Tigre;TI007;2018;Invierno;45.0;Muy deteriorada
+Tigre;TI007;2018;Otoño;40.0;Extremadamente deteriorada
+Tigre;TI007;2018;Primavera;42.0;Extremadamente deteriorada
+Tigre;TI007;2018;Verano;46.0;Muy deteriorada
+Tigre;TI008;2018;Invierno;76.0;Deteriorada
+Tigre;TI008;2018;Otoño;64.0;Muy deteriorada
+Tigre;TI008;2018;Primavera;52.0;Muy deteriorada
+Tigre;TI008;2018;Verano;46.0;Muy deteriorada
+Tigre;TI009;2018;Invierno;75.0;Deteriorada
+Tigre;TI009;2018;Otoño;75.0;Deteriorada
+Tigre;TI009;2018;Primavera;75.0;Deteriorada
+Tigre;TI009;2018;Verano;47.0;Muy deteriorada
+Vicente López;VL031;2018;Invierno;38.0;Extremadamente deteriorada
+Vicente López;VL031;2018;Otoño;51.0;Muy deteriorada
+Vicente López;VL031;2018;Primavera;39.0;Extremadamente deteriorada
+Vicente López;VL031;2018;Verano;57.0;Muy deteriorada
+Vicente López;VL032;2018;Invierno;48.0;Muy deteriorada
+Vicente López;VL032;2018;Otoño;49.0;Muy deteriorada
+Vicente López;VL032;2018;Primavera;50.0;Muy deteriorada
+Vicente López;VL032;2018;Verano;45.0;Muy deteriorada
+Vicente López;VL033;2018;Invierno;45.0;Muy deteriorada
+Vicente López;VL033;2018;Otoño;41.0;Extremadamente deteriorada
+Vicente López;VL033;2018;Primavera;41.0;Extremadamente deteriorada
+Vicente López;VL033;2018;Verano;47.0;Muy deteriorada
+Avellaneda;AV051;2019;Invierno;55.0;Muy deteriorada
+Avellaneda;AV051;2019;Otoño;38.0;Extremadamente deteriorada
+Avellaneda;AV051;2019;Primavera;40.0;Extremadamente deteriorada
+Avellaneda;AV051;2019;Verano;54.0;Muy deteriorada
+Avellaneda;AV052;2019;Invierno;49.0;Muy deteriorada
+Avellaneda;AV052;2019;Otoño;48.0;Muy deteriorada
+Avellaneda;AV052;2019;Primavera;45.0;Muy deteriorada
+Avellaneda;AV052;2019;Verano;44.0;Extremadamente deteriorada
+Avellaneda;AV053;2019;Invierno;57.0;Muy deteriorada
+Avellaneda;AV053;2019;Otoño;37.0;Extremadamente deteriorada
+Avellaneda;AV053;2019;Primavera;43.0;Extremadamente deteriorada
+Avellaneda;AV053;2019;Verano;51.0;Muy deteriorada
+Avellaneda;AV054;2019;Invierno;50.0;Muy deteriorada
+Avellaneda;AV054;2019;Otoño;41.0;Extremadamente deteriorada
+Avellaneda;AV054;2019;Primavera;43.0;Extremadamente deteriorada
+Avellaneda;AV054;2019;Verano;46.0;Muy deteriorada
+Avellaneda;AV055;2019;Invierno;61.0;Muy deteriorada
+Avellaneda;AV055;2019;Otoño;38.0;Extremadamente deteriorada
+Avellaneda;AV055;2019;Primavera;40.0;Extremadamente deteriorada
+Avellaneda;AV055;2019;Verano;48.0;Muy deteriorada
+Berazategui;BZ077;2019;Invierno;50.0;Muy deteriorada
+Berazategui;BZ077;2019;Otoño;49.0;Muy deteriorada
+Berazategui;BZ077;2019;Primavera;40.0;Extremadamente deteriorada
+Berazategui;BZ077;2019;Verano;45.0;Muy deteriorada
+Berazategui;BZ078;2019;Invierno;38.0;Extremadamente deteriorada
+Berazategui;BZ078;2019;Otoño;43.0;Extremadamente deteriorada
+Berazategui;BZ078;2019;Primavera;42.0;Extremadamente deteriorada
+Berazategui;BZ078;2019;Verano;39.0;Extremadamente deteriorada
+Berazategui;BZ080;2019;Invierno;47.0;Muy deteriorada
+Berazategui;BZ080;2019;Otoño;56.0;Muy deteriorada
+Berazategui;BZ080;2019;Primavera;43.0;Extremadamente deteriorada
+Berazategui;BZ080;2019;Verano;46.0;Muy deteriorada
+Berisso;BS091;2019;Invierno;54.0;Muy deteriorada
+Berisso;BS091;2019;Otoño;49.0;Muy deteriorada
+Berisso;BS091;2019;Primavera;36.0;Extremadamente deteriorada
+Berisso;BS091;2019;Verano;43.0;Extremadamente deteriorada
+Berisso;BS092;2019;Invierno;38.0;Extremadamente deteriorada
+Berisso;BS092;2019;Otoño;41.0;Extremadamente deteriorada
+Berisso;BS092;2019;Primavera;39.0;Extremadamente deteriorada
+Berisso;BS092;2019;Verano;39.0;Extremadamente deteriorada
+Berisso;BS093;2019;Invierno;35.0;Extremadamente deteriorada
+Berisso;BS093;2019;Otoño;69.0;Deteriorada
+Berisso;BS093;2019;Primavera;41.0;Extremadamente deteriorada
+Berisso;BS093;2019;Verano;57.0;Muy deteriorada
+Berisso;BS094;2019;Invierno;41.0;Extremadamente deteriorada
+Berisso;BS094;2019;Otoño;53.0;Muy deteriorada
+Berisso;BS094;2019;Primavera;39.0;Extremadamente deteriorada
+Berisso;BS094;2019;Verano;50.0;Muy deteriorada
+Berisso;BS095;2019;Invierno;29.0;Extremadamente deteriorada
+Berisso;BS095;2019;Otoño;34.0;Extremadamente deteriorada
+Berisso;BS095;2019;Primavera;32.0;Extremadamente deteriorada
+Berisso;BS095;2019;Verano;30.0;Extremadamente deteriorada
+CABA;CA041;2019;Invierno;35.0;Extremadamente deteriorada
+CABA;CA041;2019;Otoño;37.0;Extremadamente deteriorada
+CABA;CA041;2019;Primavera;43.0;Extremadamente deteriorada
+CABA;CA041;2019;Verano;53.0;Muy deteriorada
+CABA;CA044;2019;Invierno;24.0;Extremadamente deteriorada
+CABA;CA044;2019;Otoño;35.0;Extremadamente deteriorada
+CABA;CA044;2019;Primavera;40.0;Extremadamente deteriorada
+CABA;CA044;2019;Verano;49.0;Muy deteriorada
+CABA;CA046;2019;Invierno;32.0;Extremadamente deteriorada
+CABA;CA046;2019;Otoño;41.0;Extremadamente deteriorada
+CABA;CA046;2019;Primavera;35.0;Extremadamente deteriorada
+CABA;CA046;2019;Verano;34.0;Extremadamente deteriorada
+CABA;CA047;2019;Invierno;31.0;Extremadamente deteriorada
+CABA;CA047;2019;Otoño;54.0;Muy deteriorada
+CABA;CA047;2019;Primavera;44.0;Extremadamente deteriorada
+CABA;CA047;2019;Verano;81.0;Levemente deteriorada
+Ensenada;EN081;2019;Invierno;46.0;Muy deteriorada
+Ensenada;EN081;2019;Otoño;70.0;Deteriorada
+Ensenada;EN081;2019;Primavera;48.0;Muy deteriorada
+Ensenada;EN081;2019;Verano;62.0;Muy deteriorada
+Ensenada;EN082;2019;Invierno;55.0;Muy deteriorada
+Ensenada;EN082;2019;Otoño;66.0;Deteriorada
+Ensenada;EN082;2019;Primavera;71.0;Deteriorada
+Ensenada;EN082;2019;Verano;66.0;Deteriorada
+Ensenada;EN083;2019;Invierno;39.0;Extremadamente deteriorada
+Ensenada;EN083;2019;Otoño;36.0;Extremadamente deteriorada
+Ensenada;EN083;2019;Primavera;41.0;Extremadamente deteriorada
+Ensenada;EN083;2019;Verano;38.0;Extremadamente deteriorada
+Ensenada;EN084;2019;Invierno;62.0;Muy deteriorada
+Ensenada;EN084;2019;Otoño;55.0;Muy deteriorada
+Ensenada;EN084;2019;Primavera;55.0;Muy deteriorada
+Ensenada;EN084;2019;Verano;46.0;Muy deteriorada
+Quilmes;QU061;2019;Otoño;41.0;Extremadamente deteriorada
+Quilmes;QU061;2019;Primavera;38.0;Extremadamente deteriorada
+Quilmes;QU061;2019;Verano;58.0;Muy deteriorada
+Quilmes;QU062;2019;Otoño;48.0;Muy deteriorada
+Quilmes;QU062;2019;Primavera;42.0;Extremadamente deteriorada
+Quilmes;QU062;2019;Verano;61.0;Muy deteriorada
+Quilmes;QU063;2019;Invierno;60.0;Muy deteriorada
+Quilmes;QU063;2019;Otoño;49.0;Muy deteriorada
+Quilmes;QU063;2019;Primavera;32.0;Extremadamente deteriorada
+Quilmes;QU063;2019;Verano;74.0;Deteriorada
+San Fernando;SF015;2019;Invierno;42.0;Extremadamente deteriorada
+San Fernando;SF015;2019;Otoño;37.0;Extremadamente deteriorada
+San Fernando;SF015;2019;Primavera;40.0;Extremadamente deteriorada
+San Fernando;SF015;2019;Verano;41.0;Extremadamente deteriorada
+San Isidro;SI021;2019;Verano;66.0;Deteriorada
+San Isidro;SI022;2019;Invierno;41.0;Extremadamente deteriorada
+San Isidro;SI022;2019;Otoño;47.0;Muy deteriorada
+San Isidro;SI022;2019;Primavera;41.0;Extremadamente deteriorada
+San Isidro;SI022;2019;Verano;61.0;Muy deteriorada
+San Isidro;SI023;2019;Invierno;36.0;Extremadamente deteriorada
+San Isidro;SI023;2019;Otoño;40.0;Extremadamente deteriorada
+San Isidro;SI023;2019;Primavera;32.0;Extremadamente deteriorada
+San Isidro;SI023;2019;Verano;27.0;Extremadamente deteriorada
+San Isidro;SI024;2019;Invierno;42.0;Extremadamente deteriorada
+San Isidro;SI024;2019;Otoño;52.0;Muy deteriorada
+San Isidro;SI024;2019;Primavera;40.0;Extremadamente deteriorada
+San Isidro;SI024;2019;Verano;37.0;Extremadamente deteriorada
+Tigre;TI001;2019;Invierno;77.0;Deteriorada
+Tigre;TI001;2019;Otoño;53.0;Muy deteriorada
+Tigre;TI001;2019;Primavera;61.0;Muy deteriorada
+Tigre;TI001;2019;Verano;59.0;Muy deteriorada
+Tigre;TI002;2019;Invierno;43.0;Extremadamente deteriorada
+Tigre;TI002;2019;Otoño;38.0;Extremadamente deteriorada
+Tigre;TI002;2019;Primavera;44.0;Extremadamente deteriorada
+Tigre;TI002;2019;Verano;51.0;Muy deteriorada
+Tigre;TI003;2019;Invierno;46.0;Muy deteriorada
+Tigre;TI003;2019;Otoño;60.0;Muy deteriorada
+Tigre;TI003;2019;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI003;2019;Verano;61.0;Muy deteriorada
+Tigre;TI004;2019;Invierno;42.0;Extremadamente deteriorada
+Tigre;TI004;2019;Otoño;45.0;Muy deteriorada
+Tigre;TI004;2019;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI004;2019;Verano;46.0;Muy deteriorada
+Tigre;TI005;2019;Invierno;41.0;Extremadamente deteriorada
+Tigre;TI005;2019;Otoño;35.0;Extremadamente deteriorada
+Tigre;TI005;2019;Primavera;41.0;Extremadamente deteriorada
+Tigre;TI005;2019;Verano;52.0;Muy deteriorada
+Tigre;TI006;2019;Invierno;55.0;Muy deteriorada
+Tigre;TI006;2019;Otoño;51.0;Muy deteriorada
+Tigre;TI006;2019;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI006;2019;Verano;70.0;Deteriorada
+Tigre;TI007;2019;Invierno;43.0;Extremadamente deteriorada
+Tigre;TI007;2019;Otoño;40.0;Extremadamente deteriorada
+Tigre;TI007;2019;Primavera;37.0;Extremadamente deteriorada
+Tigre;TI007;2019;Verano;47.0;Muy deteriorada
+Tigre;TI008;2019;Invierno;60.0;Muy deteriorada
+Tigre;TI008;2019;Otoño;58.0;Muy deteriorada
+Tigre;TI008;2019;Primavera;55.0;Muy deteriorada
+Tigre;TI008;2019;Verano;48.0;Muy deteriorada
+Tigre;TI009;2019;Invierno;77.0;Deteriorada
+Tigre;TI009;2019;Otoño;58.0;Muy deteriorada
+Tigre;TI009;2019;Primavera;58.0;Muy deteriorada
+Tigre;TI009;2019;Verano;62.0;Muy deteriorada
+Vicente López;VL031;2019;Invierno;36.0;Extremadamente deteriorada
+Vicente López;VL031;2019;Otoño;40.0;Extremadamente deteriorada
+Vicente López;VL031;2019;Primavera;40.0;Extremadamente deteriorada
+Vicente López;VL031;2019;Verano;40.0;Extremadamente deteriorada
+Vicente López;VL032;2019;Invierno;43.0;Extremadamente deteriorada
+Vicente López;VL032;2019;Primavera;44.0;Extremadamente deteriorada
+Vicente López;VL032;2019;Verano;42.0;Extremadamente deteriorada
+Vicente López;VL033;2019;Invierno;41.0;Extremadamente deteriorada
+Vicente López;VL033;2019;Otoño;39.0;Extremadamente deteriorada
+Vicente López;VL033;2019;Primavera;48.0;Muy deteriorada
+Vicente López;VL033;2019;Verano;45.0;Muy deteriorada
+Avellaneda;AV051;2020;Primavera;47.0;Muy deteriorada
+Avellaneda;AV051;2020;Verano;59.0;Muy deteriorada
+Avellaneda;AV052;2020;Primavera;48.0;Muy deteriorada
+Avellaneda;AV052;2020;Verano;62.0;Muy deteriorada
+Avellaneda;AV053;2020;Primavera;50.0;Muy deteriorada
+Avellaneda;AV053;2020;Verano;65.0;Deteriorada
+Avellaneda;AV054;2020;Primavera;43.0;Extremadamente deteriorada
+Avellaneda;AV054;2020;Verano;51.0;Muy deteriorada
+Avellaneda;AV055;2020;Primavera;53.0;Muy deteriorada
+Avellaneda;AV055;2020;Verano;60.0;Muy deteriorada
+Berazategui;BZ077;2020;Primavera;60.0;Muy deteriorada
+Berazategui;BZ077;2020;Verano;37.0;Extremadamente deteriorada
+Berazategui;BZ078;2020;Primavera;49.0;Muy deteriorada
+Berazategui;BZ078;2020;Verano;39.0;Extremadamente deteriorada
+Berazategui;BZ080;2020;Primavera;63.0;Muy deteriorada
+Berazategui;BZ080;2020;Verano;39.0;Extremadamente deteriorada
+Berisso;BS091;2020;Verano;42.0;Extremadamente deteriorada
+Berisso;BS092;2020;Verano;42.0;Extremadamente deteriorada
+Berisso;BS093;2020;Verano;70.0;Deteriorada
+Berisso;BS094;2020;Verano;58.0;Muy deteriorada
+Berisso;BS095;2020;Verano;29.0;Extremadamente deteriorada
+CABA;CA041;2020;Primavera;50.0;Muy deteriorada
+CABA;CA041;2020;Verano;55.0;Muy deteriorada
+CABA;CA044;2020;Primavera;56.0;Muy deteriorada
+CABA;CA044;2020;Verano;47.0;Muy deteriorada
+CABA;CA046;2020;Primavera;50.0;Muy deteriorada
+CABA;CA046;2020;Verano;46.0;Muy deteriorada
+CABA;CA047;2020;Primavera;55.0;Muy deteriorada
+CABA;CA047;2020;Verano;66.0;Deteriorada
+Ensenada;EN081;2020;Primavera;53.0;Muy deteriorada
+Ensenada;EN081;2020;Verano;74.0;Deteriorada
+Ensenada;EN082;2020;Primavera;66.0;Deteriorada
+Ensenada;EN082;2020;Verano;75.0;Deteriorada
+Ensenada;EN083;2020;Primavera;42.0;Extremadamente deteriorada
+Ensenada;EN083;2020;Verano;32.0;Extremadamente deteriorada
+Ensenada;EN084;2020;Primavera;62.0;Muy deteriorada
+Ensenada;EN084;2020;Verano;70.0;Deteriorada
+Quilmes;QU061;2020;Verano;83.0;Levemente deteriorada
+Quilmes;QU062;2020;Verano;81.0;Levemente deteriorada
+Quilmes;QU063;2020;Verano;81.0;Levemente deteriorada
+San Fernando;SF015;2020;Primavera;45.0;Muy deteriorada
+San Fernando;SF015;2020;Verano;44.0;Extremadamente deteriorada
+San Isidro;SI022;2020;Primavera;50.0;Muy deteriorada
+San Isidro;SI022;2020;Verano;49.0;Muy deteriorada
+San Isidro;SI023;2020;Primavera;37.0;Extremadamente deteriorada
+San Isidro;SI023;2020;Verano;36.0;Extremadamente deteriorada
+San Isidro;SI024;2020;Primavera;45.0;Muy deteriorada
+San Isidro;SI024;2020;Verano;44.0;Extremadamente deteriorada
+Tigre;TI001;2020;Primavera;64.0;Muy deteriorada
+Tigre;TI001;2020;Verano;75.0;Deteriorada
+Tigre;TI002;2020;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI002;2020;Verano;51.0;Muy deteriorada
+Tigre;TI003;2020;Primavera;46.0;Muy deteriorada
+Tigre;TI003;2020;Verano;53.0;Muy deteriorada
+Tigre;TI004;2020;Primavera;48.0;Muy deteriorada
+Tigre;TI004;2020;Verano;47.0;Muy deteriorada
+Tigre;TI005;2020;Primavera;43.0;Extremadamente deteriorada
+Tigre;TI005;2020;Verano;48.0;Muy deteriorada
+Tigre;TI006;2020;Primavera;40.0;Extremadamente deteriorada
+Tigre;TI006;2020;Verano;54.0;Muy deteriorada
+Tigre;TI007;2020;Primavera;45.0;Muy deteriorada
+Tigre;TI007;2020;Verano;49.0;Muy deteriorada
+Tigre;TI008;2020;Primavera;69.0;Deteriorada
+Tigre;TI008;2020;Verano;72.0;Deteriorada
+Tigre;TI009;2020;Primavera;63.0;Muy deteriorada
+Tigre;TI009;2020;Verano;70.0;Deteriorada
+Vicente López;VL031;2020;Primavera;41.0;Extremadamente deteriorada
+Vicente López;VL031;2020;Verano;40.0;Extremadamente deteriorada
+Vicente López;VL032;2020;Primavera;45.0;Muy deteriorada
+Vicente López;VL032;2020;Verano;46.0;Muy deteriorada
+Vicente López;VL033;2020;Primavera;45.0;Muy deteriorada
+Vicente López;VL033;2020;Verano;45.0;Muy deteriorada
+Avellaneda;AV051;2021;Invierno;40.0;Extremadamente deteriorada
+Avellaneda;AV051;2021;Otoño;48.0;Muy deteriorada
+Avellaneda;AV051;2021;Primavera;52.0;Muy deteriorada
+Avellaneda;AV051;2021;Verano;45.0;Muy deteriorada
+Avellaneda;AV052;2021;Invierno;38.0;Extremadamente deteriorada
+Avellaneda;AV052;2021;Otoño;41.0;Extremadamente deteriorada
+Avellaneda;AV052;2021;Primavera;50.0;Muy deteriorada
+Avellaneda;AV052;2021;Verano;39.0;Extremadamente deteriorada
+Avellaneda;AV053;2021;Invierno;59.0;Muy deteriorada
+Avellaneda;AV053;2021;Otoño;38.0;Extremadamente deteriorada
+Avellaneda;AV053;2021;Primavera;34.0;Extremadamente deteriorada
+Avellaneda;AV053;2021;Verano;36.0;Extremadamente deteriorada
+Avellaneda;AV054;2021;Invierno;38.0;Extremadamente deteriorada
+Avellaneda;AV054;2021;Otoño;34.0;Extremadamente deteriorada
+Avellaneda;AV054;2021;Primavera;53.0;Muy deteriorada
+Avellaneda;AV054;2021;Verano;38.0;Extremadamente deteriorada
+Avellaneda;AV055;2021;Invierno;46.0;Muy deteriorada
+Avellaneda;AV055;2021;Otoño;39.0;Extremadamente deteriorada
+Avellaneda;AV055;2021;Primavera;47.0;Muy deteriorada
+Avellaneda;AV055;2021;Verano;47.0;Muy deteriorada
+Berazategui;BZ077;2021;Invierno;61.0;Muy deteriorada
+Berazategui;BZ077;2021;Otoño;41.0;Extremadamente deteriorada
+Berazategui;BZ077;2021;Primavera;52.0;Muy deteriorada
+Berazategui;BZ077;2021;Verano;35.0;Extremadamente deteriorada
+Berazategui;BZ078;2021;Invierno;45.0;Muy deteriorada
+Berazategui;BZ078;2021;Otoño;42.0;Extremadamente deteriorada
+Berazategui;BZ078;2021;Primavera;39.0;Extremadamente deteriorada
+Berazategui;BZ078;2021;Verano;33.0;Extremadamente deteriorada
+Berazategui;BZ080;2021;Invierno;43.0;Extremadamente deteriorada
+Berazategui;BZ080;2021;Otoño;44.0;Extremadamente deteriorada
+Berazategui;BZ080;2021;Primavera;33.0;Extremadamente deteriorada
+Berazategui;BZ080;2021;Verano;51.0;Muy deteriorada
+Berisso;BS091;2021;Invierno;41.0;Extremadamente deteriorada
+Berisso;BS091;2021;Primavera;39.0;Extremadamente deteriorada
+Berisso;BS091;2021;Verano;42.0;Extremadamente deteriorada
+Berisso;BS092;2021;Invierno;37.0;Extremadamente deteriorada
+Berisso;BS092;2021;Primavera;38.0;Extremadamente deteriorada
+Berisso;BS092;2021;Verano;43.0;Extremadamente deteriorada
+Berisso;BS093;2021;Invierno;43.0;Extremadamente deteriorada
+Berisso;BS093;2021;Primavera;49.0;Muy deteriorada
+Berisso;BS093;2021;Verano;46.0;Muy deteriorada
+Berisso;BS094;2021;Invierno;46.0;Muy deteriorada
+Berisso;BS094;2021;Primavera;62.0;Muy deteriorada
+Berisso;BS094;2021;Verano;49.0;Muy deteriorada
+Berisso;BS095;2021;Invierno;28.0;Extremadamente deteriorada
+Berisso;BS095;2021;Primavera;26.0;Extremadamente deteriorada
+Berisso;BS095;2021;Verano;26.0;Extremadamente deteriorada
+CABA;CA041;2021;Invierno;37.0;Extremadamente deteriorada
+CABA;CA041;2021;Primavera;39.0;Extremadamente deteriorada
+CABA;CA041;2021;Verano;41.0;Extremadamente deteriorada
+CABA;CA044;2021;Invierno;41.0;Extremadamente deteriorada
+CABA;CA044;2021;Primavera;47.0;Muy deteriorada
+CABA;CA044;2021;Verano;34.0;Extremadamente deteriorada
+CABA;CA046;2021;Invierno;45.0;Muy deteriorada
+CABA;CA046;2021;Primavera;42.0;Extremadamente deteriorada
+CABA;CA046;2021;Verano;42.0;Extremadamente deteriorada
+CABA;CA047;2021;Invierno;46.0;Muy deteriorada
+CABA;CA047;2021;Primavera;49.0;Muy deteriorada
+CABA;CA047;2021;Verano;46.0;Muy deteriorada
+Ensenada;EN081;2021;Invierno;58.0;Muy deteriorada
+Ensenada;EN081;2021;Otoño;56.0;Muy deteriorada
+Ensenada;EN081;2021;Primavera;58.0;Muy deteriorada
+Ensenada;EN081;2021;Verano;51.0;Muy deteriorada
+Ensenada;EN082;2021;Invierno;67.0;Deteriorada
+Ensenada;EN082;2021;Otoño;72.0;Deteriorada
+Ensenada;EN082;2021;Primavera;65.0;Deteriorada
+Ensenada;EN082;2021;Verano;50.0;Muy deteriorada
+Ensenada;EN083;2021;Invierno;60.0;Muy deteriorada
+Ensenada;EN083;2021;Otoño;38.0;Extremadamente deteriorada
+Ensenada;EN083;2021;Primavera;39.0;Extremadamente deteriorada
+Ensenada;EN083;2021;Verano;40.0;Extremadamente deteriorada
+Ensenada;EN084;2021;Invierno;60.0;Muy deteriorada
+Ensenada;EN084;2021;Otoño;74.0;Deteriorada
+Ensenada;EN084;2021;Primavera;58.0;Muy deteriorada
+Ensenada;EN084;2021;Verano;57.0;Muy deteriorada
+Quilmes;QU061;2021;Invierno;49.0;Muy deteriorada
+Quilmes;QU061;2021;Otoño;44.0;Extremadamente deteriorada
+Quilmes;QU061;2021;Primavera;50.0;Muy deteriorada
+Quilmes;QU061;2021;Verano;45.0;Muy deteriorada
+Quilmes;QU062;2021;Invierno;64.0;Muy deteriorada
+Quilmes;QU062;2021;Otoño;44.0;Extremadamente deteriorada
+Quilmes;QU062;2021;Primavera;53.0;Muy deteriorada
+Quilmes;QU062;2021;Verano;44.0;Extremadamente deteriorada
+Quilmes;QU063;2021;Invierno;47.0;Muy deteriorada
+Quilmes;QU063;2021;Otoño;48.0;Muy deteriorada
+Quilmes;QU063;2021;Primavera;49.0;Muy deteriorada
+Quilmes;QU063;2021;Verano;46.0;Muy deteriorada
+San Fernando;SF015;2021;Primavera;51.0;Muy deteriorada
+San Fernando;SF015;2021;Verano;41.0;Extremadamente deteriorada
+San Isidro;SI022;2021;Invierno;58.0;Muy deteriorada
+San Isidro;SI022;2021;Otoño;36.0;Extremadamente deteriorada
+San Isidro;SI022;2021;Primavera;41.0;Extremadamente deteriorada
+San Isidro;SI022;2021;Verano;42.0;Extremadamente deteriorada
+San Isidro;SI023;2021;Invierno;36.0;Extremadamente deteriorada
+San Isidro;SI023;2021;Otoño;38.0;Extremadamente deteriorada
+San Isidro;SI023;2021;Primavera;46.0;Muy deteriorada
+San Isidro;SI023;2021;Verano;33.0;Extremadamente deteriorada
+San Isidro;SI024;2021;Invierno;41.0;Extremadamente deteriorada
+San Isidro;SI024;2021;Otoño;48.0;Muy deteriorada
+San Isidro;SI024;2021;Primavera;54.0;Muy deteriorada
+San Isidro;SI024;2021;Verano;42.0;Extremadamente deteriorada
+Tigre;TI001;2021;Invierno;64.0;Muy deteriorada
+Tigre;TI001;2021;Otoño;48.0;Muy deteriorada
+Tigre;TI001;2021;Primavera;55.0;Muy deteriorada
+Tigre;TI001;2021;Verano;42.0;Extremadamente deteriorada
+Tigre;TI002;2021;Invierno;34.0;Extremadamente deteriorada
+Tigre;TI002;2021;Otoño;36.0;Extremadamente deteriorada
+Tigre;TI002;2021;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI002;2021;Verano;26.0;Extremadamente deteriorada
+Tigre;TI003;2021;Invierno;40.0;Extremadamente deteriorada
+Tigre;TI003;2021;Otoño;35.0;Extremadamente deteriorada
+Tigre;TI003;2021;Primavera;49.0;Muy deteriorada
+Tigre;TI003;2021;Verano;42.0;Extremadamente deteriorada
+Tigre;TI004;2021;Invierno;57.0;Muy deteriorada
+Tigre;TI004;2021;Otoño;29.0;Extremadamente deteriorada
+Tigre;TI004;2021;Primavera;42.0;Extremadamente deteriorada
+Tigre;TI004;2021;Verano;35.0;Extremadamente deteriorada
+Tigre;TI005;2021;Invierno;30.0;Extremadamente deteriorada
+Tigre;TI005;2021;Otoño;31.0;Extremadamente deteriorada
+Tigre;TI005;2021;Primavera;28.0;Extremadamente deteriorada
+Tigre;TI005;2021;Verano;28.0;Extremadamente deteriorada
+Tigre;TI006;2021;Invierno;43.0;Extremadamente deteriorada
+Tigre;TI006;2021;Otoño;39.0;Extremadamente deteriorada
+Tigre;TI006;2021;Primavera;48.0;Muy deteriorada
+Tigre;TI006;2021;Verano;49.0;Muy deteriorada
+Tigre;TI007;2021;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI007;2021;Otoño;40.0;Extremadamente deteriorada
+Tigre;TI007;2021;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI007;2021;Verano;30.0;Extremadamente deteriorada
+Tigre;TI008;2021;Invierno;65.0;Deteriorada
+Tigre;TI008;2021;Otoño;75.0;Deteriorada
+Tigre;TI008;2021;Primavera;49.0;Muy deteriorada
+Tigre;TI008;2021;Verano;49.0;Muy deteriorada
+Tigre;TI009;2021;Invierno;80.0;Levemente deteriorada
+Tigre;TI009;2021;Otoño;46.0;Muy deteriorada
+Tigre;TI009;2021;Primavera;49.0;Muy deteriorada
+Tigre;TI009;2021;Verano;49.0;Muy deteriorada
+Vicente López;VL031;2021;Invierno;43.0;Extremadamente deteriorada
+Vicente López;VL031;2021;Primavera;46.0;Muy deteriorada
+Vicente López;VL031;2021;Verano;46.0;Muy deteriorada
+Vicente López;VL032;2021;Invierno;44.0;Extremadamente deteriorada
+Vicente López;VL032;2021;Primavera;37.0;Extremadamente deteriorada
+Vicente López;VL032;2021;Verano;37.0;Extremadamente deteriorada
+Vicente López;VL033;2021;Invierno;54.0;Muy deteriorada
+Vicente López;VL033;2021;Otoño;43.0;Extremadamente deteriorada
+Vicente López;VL033;2021;Primavera;45.0;Muy deteriorada
+Vicente López;VL033;2021;Verano;41.0;Extremadamente deteriorada
+Avellaneda;AV051;2022;Invierno;39.0;Extremadamente deteriorada
+Avellaneda;AV051;2022;Otoño;36.0;Extremadamente deteriorada
+Avellaneda;AV051;2022;Primavera;62.0;Muy deteriorada
+Avellaneda;AV051;2022;Verano;48.0;Muy deteriorada
+Avellaneda;AV052;2022;Invierno;38.0;Extremadamente deteriorada
+Avellaneda;AV052;2022;Otoño;38.0;Extremadamente deteriorada
+Avellaneda;AV052;2022;Primavera;60.0;Muy deteriorada
+Avellaneda;AV052;2022;Verano;50.0;Muy deteriorada
+Avellaneda;AV053;2022;Invierno;37.0;Extremadamente deteriorada
+Avellaneda;AV053;2022;Otoño;39.0;Extremadamente deteriorada
+Avellaneda;AV053;2022;Primavera;60.0;Muy deteriorada
+Avellaneda;AV053;2022;Verano;42.0;Extremadamente deteriorada
+Avellaneda;AV054;2022;Invierno;35.0;Extremadamente deteriorada
+Avellaneda;AV054;2022;Otoño;37.0;Extremadamente deteriorada
+Avellaneda;AV054;2022;Primavera;50.0;Muy deteriorada
+Avellaneda;AV054;2022;Verano;49.0;Muy deteriorada
+Avellaneda;AV055;2022;Invierno;37.0;Extremadamente deteriorada
+Avellaneda;AV055;2022;Otoño;35.0;Extremadamente deteriorada
+Avellaneda;AV055;2022;Primavera;66.0;Deteriorada
+Avellaneda;AV055;2022;Verano;41.0;Extremadamente deteriorada
+Berazategui;BZ077;2022;Invierno;34.0;Extremadamente deteriorada
+Berazategui;BZ077;2022;Otoño;36.0;Extremadamente deteriorada
+Berazategui;BZ077;2022;Primavera;62.0;Muy deteriorada
+Berazategui;BZ078;2022;Invierno;33.0;Extremadamente deteriorada
+Berazategui;BZ078;2022;Otoño;36.0;Extremadamente deteriorada
+Berazategui;BZ078;2022;Primavera;56.0;Muy deteriorada
+Berazategui;BZ078;2022;Verano;55.0;Muy deteriorada
+Berazategui;BZ080;2022;Invierno;38.0;Extremadamente deteriorada
+Berazategui;BZ080;2022;Otoño;41.0;Extremadamente deteriorada
+Berazategui;BZ080;2022;Primavera;57.0;Muy deteriorada
+Berazategui;BZ080;2022;Verano;48.0;Muy deteriorada
+Berisso;BS091;2022;Invierno;39.0;Extremadamente deteriorada
+Berisso;BS091;2022;Otoño;50.0;Muy deteriorada
+Berisso;BS091;2022;Primavera;56.0;Muy deteriorada
+Berisso;BS091;2022;Verano;46.0;Muy deteriorada
+Berisso;BS092;2022;Invierno;34.0;Extremadamente deteriorada
+Berisso;BS092;2022;Otoño;41.0;Extremadamente deteriorada
+Berisso;BS092;2022;Primavera;56.0;Muy deteriorada
+Berisso;BS092;2022;Verano;53.0;Muy deteriorada
+Berisso;BS093;2022;Invierno;43.0;Extremadamente deteriorada
+Berisso;BS093;2022;Otoño;57.0;Muy deteriorada
+Berisso;BS093;2022;Primavera;47.0;Muy deteriorada
+Berisso;BS093;2022;Verano;42.0;Extremadamente deteriorada
+Berisso;BS094;2022;Invierno;41.0;Extremadamente deteriorada
+Berisso;BS094;2022;Otoño;62.0;Muy deteriorada
+Berisso;BS094;2022;Primavera;58.0;Muy deteriorada
+Berisso;BS094;2022;Verano;47.0;Muy deteriorada
+Berisso;BS095;2022;Invierno;23.0;Extremadamente deteriorada
+Berisso;BS095;2022;Otoño;29.0;Extremadamente deteriorada
+Berisso;BS095;2022;Primavera;62.0;Muy deteriorada
+Berisso;BS095;2022;Verano;32.0;Extremadamente deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2022;Invierno;43.0;Extremadamente deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2022;Otoño;54.0;Muy deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2022;Primavera;62.0;Muy deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2022;Verano;70.0;Deteriorada
+CABA;CA041;2022;Otoño;42.0;Extremadamente deteriorada
+CABA;CA041;2022;Verano;47.0;Muy deteriorada
+CABA;CA044;2022;Invierno;38.0;Extremadamente deteriorada
+CABA;CA044;2022;Otoño;42.0;Extremadamente deteriorada
+CABA;CA044;2022;Verano;59.0;Muy deteriorada
+CABA;CA046;2022;Invierno;38.0;Extremadamente deteriorada
+CABA;CA046;2022;Otoño;39.0;Extremadamente deteriorada
+CABA;CA046;2022;Verano;60.0;Muy deteriorada
+CABA;CA047;2022;Invierno;46.0;Muy deteriorada
+CABA;CA047;2022;Otoño;43.0;Extremadamente deteriorada
+CABA;CA047;2022;Verano;76.0;Deteriorada
+Ensenada;EN081;2022;Invierno;44.0;Extremadamente deteriorada
+Ensenada;EN081;2022;Otoño;64.0;Muy deteriorada
+Ensenada;EN081;2022;Primavera;66.0;Deteriorada
+Ensenada;EN081;2022;Verano;55.0;Muy deteriorada
+Ensenada;EN082;2022;Invierno;46.0;Muy deteriorada
+Ensenada;EN082;2022;Otoño;72.0;Deteriorada
+Ensenada;EN082;2022;Primavera;74.0;Deteriorada
+Ensenada;EN082;2022;Verano;42.0;Extremadamente deteriorada
+Ensenada;EN083;2022;Invierno;32.0;Extremadamente deteriorada
+Ensenada;EN083;2022;Otoño;42.0;Extremadamente deteriorada
+Ensenada;EN083;2022;Primavera;55.0;Muy deteriorada
+Ensenada;EN083;2022;Verano;56.0;Muy deteriorada
+Ensenada;EN084;2022;Invierno;48.0;Muy deteriorada
+Ensenada;EN084;2022;Otoño;59.0;Muy deteriorada
+Ensenada;EN084;2022;Primavera;68.0;Deteriorada
+Ensenada;EN084;2022;Verano;65.0;Deteriorada
+Quilmes;QU061;2022;Invierno;44.0;Extremadamente deteriorada
+Quilmes;QU061;2022;Otoño;45.0;Muy deteriorada
+Quilmes;QU061;2022;Primavera;70.0;Deteriorada
+Quilmes;QU061;2022;Verano;67.0;Deteriorada
+Quilmes;QU062;2022;Invierno;36.0;Extremadamente deteriorada
+Quilmes;QU062;2022;Otoño;45.0;Muy deteriorada
+Quilmes;QU062;2022;Primavera;66.0;Deteriorada
+Quilmes;QU062;2022;Verano;67.0;Deteriorada
+Quilmes;QU063;2022;Invierno;36.0;Extremadamente deteriorada
+Quilmes;QU063;2022;Otoño;40.0;Extremadamente deteriorada
+Quilmes;QU063;2022;Primavera;50.0;Muy deteriorada
+Quilmes;QU063;2022;Verano;66.0;Deteriorada
+San Fernando;SF015;2022;Invierno;34.0;Extremadamente deteriorada
+San Fernando;SF015;2022;Otoño;39.0;Extremadamente deteriorada
+San Fernando;SF015;2022;Primavera;68.0;Deteriorada
+San Fernando;SF015;2022;Verano;57.0;Muy deteriorada
+San Isidro;SI022;2022;Otoño;58.0;Muy deteriorada
+San Isidro;SI022;2022;Primavera;62.0;Muy deteriorada
+San Isidro;SI022;2022;Verano;48.0;Muy deteriorada
+San Isidro;SI023;2022;Otoño;35.0;Extremadamente deteriorada
+San Isidro;SI023;2022;Primavera;55.0;Muy deteriorada
+San Isidro;SI023;2022;Verano;34.0;Extremadamente deteriorada
+San Isidro;SI024;2022;Otoño;45.0;Muy deteriorada
+San Isidro;SI024;2022;Primavera;72.0;Deteriorada
+Tigre;TI001;2022;Invierno;53.0;Muy deteriorada
+Tigre;TI001;2022;Otoño;66.0;Deteriorada
+Tigre;TI001;2022;Primavera;76.0;Deteriorada
+Tigre;TI001;2022;Verano;62.0;Muy deteriorada
+Tigre;TI002;2022;Invierno;32.0;Extremadamente deteriorada
+Tigre;TI002;2022;Otoño;42.0;Extremadamente deteriorada
+Tigre;TI002;2022;Primavera;41.0;Extremadamente deteriorada
+Tigre;TI002;2022;Verano;49.0;Muy deteriorada
+Tigre;TI003;2022;Invierno;58.0;Muy deteriorada
+Tigre;TI003;2022;Otoño;40.0;Extremadamente deteriorada
+Tigre;TI003;2022;Primavera;38.0;Extremadamente deteriorada
+Tigre;TI003;2022;Verano;51.0;Muy deteriorada
+Tigre;TI004;2022;Invierno;37.0;Extremadamente deteriorada
+Tigre;TI004;2022;Otoño;37.0;Extremadamente deteriorada
+Tigre;TI004;2022;Primavera;60.0;Muy deteriorada
+Tigre;TI004;2022;Verano;49.0;Muy deteriorada
+Tigre;TI005;2022;Invierno;34.0;Extremadamente deteriorada
+Tigre;TI005;2022;Otoño;37.0;Extremadamente deteriorada
+Tigre;TI005;2022;Primavera;78.0;Deteriorada
+Tigre;TI005;2022;Verano;42.0;Extremadamente deteriorada
+Tigre;TI006;2022;Invierno;49.0;Muy deteriorada
+Tigre;TI006;2022;Otoño;36.0;Extremadamente deteriorada
+Tigre;TI006;2022;Primavera;40.0;Extremadamente deteriorada
+Tigre;TI006;2022;Verano;48.0;Muy deteriorada
+Tigre;TI007;2022;Invierno;30.0;Extremadamente deteriorada
+Tigre;TI007;2022;Otoño;41.0;Extremadamente deteriorada
+Tigre;TI007;2022;Primavera;59.0;Muy deteriorada
+Tigre;TI007;2022;Verano;37.0;Extremadamente deteriorada
+Tigre;TI008;2022;Invierno;58.0;Muy deteriorada
+Tigre;TI008;2022;Otoño;64.0;Muy deteriorada
+Tigre;TI008;2022;Primavera;57.0;Muy deteriorada
+Tigre;TI008;2022;Verano;50.0;Muy deteriorada
+Tigre;TI009;2022;Invierno;53.0;Muy deteriorada
+Tigre;TI009;2022;Otoño;67.0;Deteriorada
+Tigre;TI009;2022;Primavera;58.0;Muy deteriorada
+Tigre;TI009;2022;Verano;67.0;Deteriorada
+Vicente López;VL031;2022;Invierno;40.0;Extremadamente deteriorada
+Vicente López;VL031;2022;Otoño;38.0;Extremadamente deteriorada
+Vicente López;VL031;2022;Primavera;68.0;Deteriorada
+Vicente López;VL031;2022;Verano;52.0;Muy deteriorada
+Vicente López;VL032;2022;Invierno;37.0;Extremadamente deteriorada
+Vicente López;VL032;2022;Otoño;37.0;Extremadamente deteriorada
+Vicente López;VL032;2022;Primavera;59.0;Muy deteriorada
+Vicente López;VL032;2022;Verano;43.0;Extremadamente deteriorada
+Vicente López;VL033;2022;Invierno;42.0;Extremadamente deteriorada
+Vicente López;VL033;2022;Otoño;52.0;Muy deteriorada
+Vicente López;VL033;2022;Primavera;66.0;Deteriorada
+Vicente López;VL033;2022;Verano;48.0;Muy deteriorada
+Avellaneda;AC001;2023;Invierno;34.0;Extremadamente deteriorada
+Avellaneda;AC001;2023;Primavera;26.0;Extremadamente deteriorada
+Avellaneda;AV051;2023;Invierno;40.0;Extremadamente deteriorada
+Avellaneda;AV051;2023;Otoño;44.0;Extremadamente deteriorada
+Avellaneda;AV051;2023;Primavera;58.0;Muy deteriorada
+Avellaneda;AV051;2023;Verano;60.0;Muy deteriorada
+Avellaneda;AV052;2023;Invierno;40.0;Extremadamente deteriorada
+Avellaneda;AV052;2023;Otoño;42.0;Extremadamente deteriorada
+Avellaneda;AV052;2023;Primavera;57.0;Muy deteriorada
+Avellaneda;AV052;2023;Verano;59.0;Muy deteriorada
+Avellaneda;AV053;2023;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV053;2023;Otoño;37.0;Extremadamente deteriorada
+Avellaneda;AV053;2023;Primavera;52.0;Muy deteriorada
+Avellaneda;AV053;2023;Verano;53.0;Muy deteriorada
+Avellaneda;AV054;2023;Invierno;39.0;Extremadamente deteriorada
+Avellaneda;AV054;2023;Otoño;41.0;Extremadamente deteriorada
+Avellaneda;AV054;2023;Primavera;61.0;Muy deteriorada
+Avellaneda;AV054;2023;Verano;47.0;Muy deteriorada
+Avellaneda;AV055;2023;Invierno;42.0;Extremadamente deteriorada
+Avellaneda;AV055;2023;Otoño;44.0;Extremadamente deteriorada
+Avellaneda;AV055;2023;Primavera;57.0;Muy deteriorada
+Avellaneda;AV055;2023;Verano;51.0;Muy deteriorada
+Berazategui;BZ077;2023;Otoño;32.0;Extremadamente deteriorada
+Berazategui;BZ077;2023;Primavera;33.0;Extremadamente deteriorada
+Berazategui;BZ078;2023;Otoño;31.0;Extremadamente deteriorada
+Berazategui;BZ078;2023;Primavera;36.0;Extremadamente deteriorada
+Berazategui;BZ080;2023;Otoño;37.0;Extremadamente deteriorada
+Berazategui;BZ080;2023;Primavera;45.0;Muy deteriorada
+Berisso;BS091;2023;Invierno;45.0;Muy deteriorada
+Berisso;BS091;2023;Otoño;35.0;Extremadamente deteriorada
+Berisso;BS091;2023;Primavera;54.0;Muy deteriorada
+Berisso;BS092;2023;Otoño;40.0;Extremadamente deteriorada
+Berisso;BS092;2023;Primavera;39.0;Extremadamente deteriorada
+Berisso;BS093;2023;Invierno;46.0;Muy deteriorada
+Berisso;BS093;2023;Otoño;40.0;Extremadamente deteriorada
+Berisso;BS093;2023;Primavera;63.0;Muy deteriorada
+Berisso;BS094;2023;Invierno;56.0;Muy deteriorada
+Berisso;BS094;2023;Otoño;40.0;Extremadamente deteriorada
+Berisso;BS094;2023;Primavera;56.0;Muy deteriorada
+Berisso;BS095;2023;Otoño;35.0;Extremadamente deteriorada
+Berisso;BS095;2023;Primavera;27.0;Extremadamente deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2023;Invierno;46.0;Muy deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2023;Otoño;43.0;Extremadamente deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2023;Primavera;52.0;Muy deteriorada
+CABA;CA041;2023;Otoño;35.0;Extremadamente deteriorada
+CABA;CA041;2023;Verano;57.0;Muy deteriorada
+CABA;CA044;2023;Otoño;37.0;Extremadamente deteriorada
+CABA;CA044;2023;Verano;51.0;Muy deteriorada
+CABA;CA046;2023;Otoño;37.0;Extremadamente deteriorada
+CABA;CA046;2023;Verano;53.0;Muy deteriorada
+CABA;CA047;2023;Otoño;40.0;Extremadamente deteriorada
+CABA;CA047;2023;Verano;57.0;Muy deteriorada
+Ensenada;EN081;2023;Invierno;52.0;Muy deteriorada
+Ensenada;EN081;2023;Otoño;40.0;Extremadamente deteriorada
+Ensenada;EN081;2023;Primavera;63.0;Muy deteriorada
+Ensenada;EN082;2023;Invierno;62.0;Muy deteriorada
+Ensenada;EN082;2023;Otoño;45.0;Muy deteriorada
+Ensenada;EN082;2023;Primavera;82.0;Levemente deteriorada
+Ensenada;EN083;2023;Invierno;42.0;Extremadamente deteriorada
+Ensenada;EN083;2023;Otoño;36.0;Extremadamente deteriorada
+Ensenada;EN083;2023;Primavera;37.0;Extremadamente deteriorada
+Ensenada;EN084;2023;Invierno;54.0;Muy deteriorada
+Ensenada;EN084;2023;Otoño;44.0;Extremadamente deteriorada
+Ensenada;EN084;2023;Primavera;53.0;Muy deteriorada
+Quilmes;QU061;2023;Invierno;44.0;Extremadamente deteriorada
+Quilmes;QU061;2023;Otoño;41.0;Extremadamente deteriorada
+Quilmes;QU061;2023;Primavera;68.0;Deteriorada
+Quilmes;QU061;2023;Verano;56.0;Muy deteriorada
+Quilmes;QU062;2023;Invierno;43.0;Extremadamente deteriorada
+Quilmes;QU062;2023;Otoño;42.0;Extremadamente deteriorada
+Quilmes;QU062;2023;Primavera;60.0;Muy deteriorada
+Quilmes;QU062;2023;Verano;61.0;Muy deteriorada
+Quilmes;QU063;2023;Invierno;56.0;Muy deteriorada
+Quilmes;QU063;2023;Otoño;39.0;Extremadamente deteriorada
+Quilmes;QU063;2023;Primavera;60.0;Muy deteriorada
+San Fernando;SF015;2023;Invierno;44.0;Extremadamente deteriorada
+San Fernando;SF015;2023;Otoño;38.0;Extremadamente deteriorada
+San Fernando;SF015;2023;Primavera;32.0;Extremadamente deteriorada
+San Fernando;SF015;2023;Verano;40.0;Extremadamente deteriorada
+San Isidro;SI022;2023;Invierno;45.0;Muy deteriorada
+San Isidro;SI022;2023;Otoño;39.0;Extremadamente deteriorada
+San Isidro;SI022;2023;Primavera;64.0;Muy deteriorada
+San Isidro;SI022;2023;Verano;53.0;Muy deteriorada
+San Isidro;SI023;2023;Invierno;37.0;Extremadamente deteriorada
+San Isidro;SI023;2023;Otoño;34.0;Extremadamente deteriorada
+San Isidro;SI023;2023;Primavera;34.0;Extremadamente deteriorada
+San Isidro;SI024;2023;Invierno;42.0;Extremadamente deteriorada
+San Isidro;SI024;2023;Otoño;38.0;Extremadamente deteriorada
+San Isidro;SI024;2023;Primavera;62.0;Muy deteriorada
+San Isidro;SI024;2023;Verano;49.0;Muy deteriorada
+Tigre;TI001;2023;Invierno;57.0;Muy deteriorada
+Tigre;TI001;2023;Otoño;41.0;Extremadamente deteriorada
+Tigre;TI001;2023;Primavera;66.0;Deteriorada
+Tigre;TI001;2023;Verano;67.0;Deteriorada
+Tigre;TI002;2023;Invierno;38.0;Extremadamente deteriorada
+Tigre;TI002;2023;Otoño;39.0;Extremadamente deteriorada
+Tigre;TI002;2023;Primavera;49.0;Muy deteriorada
+Tigre;TI002;2023;Verano;52.0;Muy deteriorada
+Tigre;TI003;2023;Invierno;41.0;Extremadamente deteriorada
+Tigre;TI003;2023;Otoño;37.0;Extremadamente deteriorada
+Tigre;TI003;2023;Primavera;46.0;Muy deteriorada
+Tigre;TI003;2023;Verano;49.0;Muy deteriorada
+Tigre;TI004;2023;Invierno;35.0;Extremadamente deteriorada
+Tigre;TI004;2023;Otoño;42.0;Extremadamente deteriorada
+Tigre;TI004;2023;Primavera;36.0;Extremadamente deteriorada
+Tigre;TI004;2023;Verano;39.0;Extremadamente deteriorada
+Tigre;TI005;2023;Invierno;34.0;Extremadamente deteriorada
+Tigre;TI005;2023;Otoño;37.0;Extremadamente deteriorada
+Tigre;TI005;2023;Primavera;34.0;Extremadamente deteriorada
+Tigre;TI005;2023;Verano;45.0;Muy deteriorada
+Tigre;TI006;2023;Invierno;37.0;Extremadamente deteriorada
+Tigre;TI006;2023;Otoño;40.0;Extremadamente deteriorada
+Tigre;TI006;2023;Primavera;49.0;Muy deteriorada
+Tigre;TI006;2023;Verano;50.0;Muy deteriorada
+Tigre;TI007;2023;Invierno;37.0;Extremadamente deteriorada
+Tigre;TI007;2023;Otoño;37.0;Extremadamente deteriorada
+Tigre;TI007;2023;Primavera;40.0;Extremadamente deteriorada
+Tigre;TI007;2023;Verano;33.0;Extremadamente deteriorada
+Tigre;TI008;2023;Invierno;46.0;Muy deteriorada
+Tigre;TI008;2023;Otoño;45.0;Muy deteriorada
+Tigre;TI008;2023;Primavera;61.0;Muy deteriorada
+Tigre;TI008;2023;Verano;75.0;Deteriorada
+Tigre;TI009;2023;Invierno;72.0;Deteriorada
+Tigre;TI009;2023;Otoño;42.0;Extremadamente deteriorada
+Tigre;TI009;2023;Primavera;60.0;Muy deteriorada
+Tigre;TI009;2023;Verano;56.0;Muy deteriorada
+Vicente López;VL031;2023;Invierno;39.0;Extremadamente deteriorada
+Vicente López;VL031;2023;Otoño;39.0;Extremadamente deteriorada
+Vicente López;VL031;2023;Primavera;39.0;Extremadamente deteriorada
+Vicente López;VL031;2023;Verano;39.0;Extremadamente deteriorada
+Vicente López;VL032;2023;Invierno;39.0;Extremadamente deteriorada
+Vicente López;VL032;2023;Otoño;39.0;Extremadamente deteriorada
+Vicente López;VL032;2023;Primavera;35.0;Extremadamente deteriorada
+Vicente López;VL032;2023;Verano;43.0;Extremadamente deteriorada
+Vicente López;VL033;2023;Invierno;40.0;Extremadamente deteriorada
+Vicente López;VL033;2023;Otoño;39.0;Extremadamente deteriorada
+Vicente López;VL033;2023;Primavera;47.0;Muy deteriorada
+Vicente López;VL033;2023;Verano;38.0;Extremadamente deteriorada
+Avellaneda;AC001;2024;Verano;33.0;Extremadamente deteriorada
+Avellaneda;AV051;2024;Verano;53.0;Muy deteriorada
+Avellaneda;AV052;2024;Verano;45.0;Muy deteriorada
+Avellaneda;AV053;2024;Primavera;36.0;Extremadamente deteriorada
+Avellaneda;AV053;2024;Verano;52.0;Muy deteriorada
+Avellaneda;AV054;2024;Verano;47.0;Muy deteriorada
+Avellaneda;AV055;2024;Verano;52.0;Muy deteriorada
+Berazategui;BZ077;2024;Verano;62.0;Muy deteriorada
+Berazategui;BZ078;2024;Verano;43.0;Extremadamente deteriorada
+Berazategui;BZ080;2024;Primavera;48.0;Muy deteriorada
+Berazategui;BZ080;2024;Verano;54.0;Muy deteriorada
+Berisso;BS091;2024;Verano;38.0;Extremadamente deteriorada
+Berisso;BS092;2024;Verano;38.0;Extremadamente deteriorada
+Berisso;BS093;2024;Verano;66.0;Deteriorada
+Berisso;BS094;2024;Verano;62.0;Muy deteriorada
+Berisso;BS095;2024;Verano;29.0;Extremadamente deteriorada
+Boca Cerrada (Res.Nat. Punta Lara);EN-extra;2024;Verano;58.0;Muy deteriorada
+Ensenada;EN081;2024;Primavera;62.0;Muy deteriorada
+Ensenada;EN081;2024;Verano;57.0;Muy deteriorada
+Ensenada;EN082;2024;Verano;59.0;Muy deteriorada
+Ensenada;EN083;2024;Verano;37.0;Extremadamente deteriorada
+Ensenada;EN084;2024;Verano;67.0;Deteriorada
+Quilmes;QU061;2024;Verano;57.0;Muy deteriorada
+Quilmes;QU062;2024;Verano;58.0;Muy deteriorada
+Quilmes;QU063;2024;Primavera;41.0;Extremadamente deteriorada
+Quilmes;QU063;2024;Verano;59.0;Muy deteriorada
+San Fernando;SF015;2024;Verano;39.0;Extremadamente deteriorada
+San Isidro;SI021;2024;Verano;57.0;Muy deteriorada
+San Isidro;SI022;2024;Verano;52.0;Muy deteriorada
+San Isidro;SI023;2024;Primavera;36.0;Extremadamente deteriorada
+San Isidro;SI023;2024;Verano;30.0;Extremadamente deteriorada
+San Isidro;SI024;2024;Verano;49.0;Muy deteriorada
+Tigre;TI001;2024;Verano;58.0;Muy deteriorada
+Tigre;TI002;2024;Verano;45.0;Muy deteriorada
+Tigre;TI003;2024;Primavera;38.0;Extremadamente deteriorada
+Tigre;TI003;2024;Verano;54.0;Muy deteriorada
+Tigre;TI004;2024;Verano;38.0;Extremadamente deteriorada
+Tigre;TI005;2024;Verano;38.0;Extremadamente deteriorada
+Tigre;TI006;2024;Verano;51.0;Muy deteriorada
+Tigre;TI007;2024;Verano;39.0;Extremadamente deteriorada
+Tigre;TI008;2024;Verano;67.0;Deteriorada
+Tigre;TI009;2024;Verano;66.0;Deteriorada
+Vicente López;VL031;2024;Primavera;36.0;Extremadamente deteriorada
+Vicente López;VL031;2024;Verano;41.0;Extremadamente deteriorada
+Vicente López;VL032;2024;Verano;42.0;Extremadamente deteriorada
+Vicente López;VL033;2024;Verano;44.0;Extremadamente deteriorada
+Avellaneda;AV053;2025;Otoño;53.0;Muy deteriorada
+Avellaneda;AV053;2025;Primavera;64.0;Muy deteriorada
+Berazategui;BZ080;2025;Otoño;61.0;Muy deteriorada
+Berazategui;BZ080;2025;Primavera;44.0;Extremadamente deteriorada
+Berisso;BS093;2025;Otoño;52.0;Muy deteriorada
+Berisso;BS093;2025;Primavera;54.0;Muy deteriorada
+Ensenada;EN081;2025;Otoño;69.0;Deteriorada
+Ensenada;EN081;2025;Primavera;72.0;Deteriorada
+Quilmes;QU063;2025;Otoño;39.0;Extremadamente deteriorada
+Quilmes;QU063;2025;Primavera;63.0;Muy deteriorada
+San Fernando;SF015;2025;Otoño;41.0;Extremadamente deteriorada
+San Fernando;SF015;2025;Primavera;45.0;Muy deteriorada
+San Isidro;SI023;2025;Otoño;31.0;Extremadamente deteriorada
+San Isidro;SI023;2025;Primavera;60.0;Muy deteriorada
+Tigre;TI003;2025;Otoño;49.0;Muy deteriorada
+Tigre;TI003;2025;Primavera;64.0;Muy deteriorada
+Vicente López;VL031;2025;Otoño;34.0;Extremadamente deteriorada
+Vicente López;VL031;2025;Primavera;56.0;Muy deteriorada
+Avellaneda;AV053;2026;Verano;60.0;Muy deteriorada
+Berazategui;BZ080;2026;Verano;43.0;Extremadamente deteriorada
+Berisso;BS093;2026;Verano;50.0;Muy deteriorada
+Ensenada;EN081;2026;Verano;60.0;Muy deteriorada
+Quilmes;QU063;2026;Verano;53.0;Muy deteriorada
+San Fernando;SF015;2026;Verano;53.0;Muy deteriorada
+San Isidro;SI023;2026;Verano;44.0;Extremadamente deteriorada
+Tigre;TI003;2026;Verano;48.0;Muy deteriorada
+Vicente López;VL031;2026;Verano;44.0;Extremadamente deteriorada

@@ -1,72 +1,67 @@
-# 💧 Calidad del agua en la costa del Río de la Plata
+# Calidad del agua en la costa del Río de la Plata
 
-Análisis de la calidad del agua en la franja costera sur del Río de la Plata (Tigre a Berisso), 2018–2023, a partir de datos oficiales de monitoreo.
+Análisis de la calidad del agua en la costa sur del Río de la Plata, entre Tigre y Berisso, entre 2018 y 2023, a partir de datos oficiales de monitoreo.
 
 **Pregunta principal:** ¿Hay algún lugar y alguna época del año donde el agua esté en buen estado para nadar? ¿Mejoró en los últimos años?
 
-## 📂 Datos
+## Datos
 
 - **Fuente:** Subsecretaría de Ambiente, RIIGLO, vía [CIAM](https://ciam.ambiente.gob.ar/)
-- **Período:** 2018–2023
+- **Período analizado:** 2018 a 2023
 
-**Archivos utilizados:**
+| Archivo | Contenido | Uso |
+|---------|-----------|-----|
+| `agc_p_indice_riodelaplata_estac_total.csv` | ICA por localidad, estación, año y temporada | Archivo principal |
+| `agc_p_indice_ica_promedio_total_2023_2025.csv` | Porcentaje de mediciones por categoría, 2023 a 2025 | Comparación con el resumen oficial |
 
-| Archivo | Qué contiene | Para qué se usa |
-|---------|--------------|-----------------|
-| `agc_p_indice_riodelaplata_estac_total_3.csv` | ICA por localidad, estación, año y temporada | Archivo principal |
-| `agc_p_indice_ica_promedio_total_2023_2025_1.csv` | Porcentaje de mediciones por categoría, 2023–2025 | Contraste con el resumen oficial |
+## Índice utilizado
 
-## 🧪 Índice utilizado
+El ICA (metodología CCME) va de 0 a 100. Un valor de 95 o más corresponde a la categoría Apta, es decir, agua apta para nadar. Por debajo de 95, el agua está deteriorada en algún grado.
 
-ICA (metodología CCME), de 0 a 100. Un ICA de 95 o más se considera "apto" para nadar. Por debajo de 95, el agua está deteriorada en algún grado.
-
-## 📓 Notebooks
+## Notebooks
 
 | Orden | Notebook | Contenido |
 |-------|----------|-----------|
-| 00 | `00_introduccion.ipynb` | Pregunta, fuentes y explicación del ICA |
-| 01 | `01_limpieza.ipynb` | Carga y limpieza de los datos originales |
-| 02 | `02_alguna_vez_estuvo_bien.ipynb` | Cantidad de mediciones "Aptas" |
-| 03 | `03_mejoro.ipynb` | Evolución del ICA entre 2018 y 2023 |
-| 04 | `04_donde.ipynb` | Diferencias por localidad y estación |
-| 05 | `05_cuando.ipynb` | Diferencias por temporada |
-| 06 | `06_conclusiones.ipynb` | Respuesta a la pregunta principal y limitaciones |
+| 1 | `01_limpieza.ipynb` | Carga y limpieza de los datos originales |
+| 2 | `02_alguna_vez_estuvo_bien.ipynb` | Mediciones Apta, y diferencias por localidad, estación y temporada |
+| 3 | `03_mejoro.ipynb` | Evolución del ICA entre 2018 y 2023 y comparación con el resumen oficial |
 
-## 🛠️ Stack
+## Resultados principales
 
-- Python 3.10+
-- Pandas
-- Matplotlib
-- Power BI
+- Entre 2018 y 2023 ninguna de las 823 mediciones llegó a 95.
+- El ICA promedio bajó de 49,6 en 2018 a 45,6 en 2023, con subas y bajas en el medio.
+- Ensenada tiene el promedio más alto por localidad (55,0) y Vicente López el más bajo (43,9).
 
-## ▶️ Cómo ejecutarlo
+## Cómo ejecutarlo
 
 1. Clonar el repositorio: `git clone https://github.com/guillermina-gatti/proyecto-final-analisis-de-datos`
 2. Entrar a la carpeta: `cd proyecto-final-analisis-de-datos`
-3. Instalar dependencias: `pip install pandas matplotlib jupyter`
+3. Instalar las dependencias: `pip install pandas matplotlib jupyter`
 4. Ejecutar los notebooks en orden, empezando por `notebooks/01_limpieza.ipynb`.
 
-## 📁 Estructura
+Los notebooks leen los CSV desde `data/` y guardan los gráficos en `visuals/`.
+
+## Estructura
 
 ```
 ├── README.md
-├── notebooks/       ← análisis en orden
-├── data/            ← CSV originales y limpios
-├── visuals/         ← gráficos exportados
-├── slides/          ← presentación (.pptx y .pdf)
-├── powerbi/         ← tablero de Power BI
-└── recursos/        ← glosario
+├── notebooks/       análisis, en orden
+├── data/            CSV originales y ica_limpio.csv
+├── visuals/         gráficos exportados
+├── slides/          presentación
+├── powerbi/         tablero de Power BI
+└── recursos/        glosario
 ```
 
-## 📦 Entregables
+## Entregables
 
 - Presentación: [slides/presentacion.pdf](slides/presentacion.pdf)
-- Tablero Power BI: [powerbi/calidad_agua.pbix](powerbi/calidad_agua.pbix)
+- Tablero de Power BI: [powerbi/calidad_agua.pbix](powerbi/calidad_agua.pbix)
 - Glosario: [recursos/glosario.md](recursos/glosario.md)
 
-## ⚠️ Aclaración
+## Aclaración
 
-Este análisis no es una recomendación sanitaria. "No apta" significa que el ICA está por debajo de 95 ese día, no mide el riesgo para la salud.
+Este análisis describe el estado del agua en las fechas de muestreo. No es una recomendación sanitaria.
 
 ---
 *Autora: Guillermina Gatti*
